@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-01T18:32:23.539Z",
+  "updatedAt": "2026-12-02T23:48:26.302Z",
   "items": [
     {
-      "title": "Paramount is coming to Movies Anywhere soon",
-      "link": "https://9to5mac.com/2026/12/01/paramount-is-coming-to-movies-anywhere-soon/",
-      "pubDate": "Tue, 01 Dec 2026 18:30:16 +0000",
-      "description": "Movies Anywhere lets you buy movies once on Apple TV, Prime Video, and more, and access them digitally across all services. Most major studios have supported the service for years, but now a key holdo",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/paramount-movies-anywhere.jpg?quality=82&strip=all&w=1600",
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "pubDate": "2026-12-02T18:27:44-05:00",
+      "description": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Proton Mail expands encrypted email content search to iOS",
+      "link": "https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/",
+      "pubDate": "Wed, 02 Dec 2026 23:24:14 +0000",
+      "description": "Users who rely on Proton’s email service to keep their communications private can now search the contents of their encrypted emails directly from the iOS app. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/proton-mail-search.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
     },
     {
-      "title": "Meta Launches $299 Muse Charm",
-      "link": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/",
-      "pubDate": "Tue, 01 Dec 2026 18:18:06 +0000",
-      "description": "Meta today opened orders for the Muse Charm , a wearable device linked to its Muse AI agent. Muse Charm is priced at $299, and it is set to launch on December 3. Muse Charm has a small OLED touchs",
-      "image": "https://images.macrumors.com/article-new/2026/12/muse-charm.jpg",
-      "source": "MacRumors"
-    },
-    {
-      "title": "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out [U]",
-      "link": "https://9to5mac.com/2026/12/01/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out/",
-      "pubDate": "Tue, 01 Dec 2026 18:08:43 +0000",
-      "description": "Update, December 1, 1:07 p.m. ET: The public builds are now available as well. In addition to releasing the third developer betas across multiple OS 27.3 platforms, Apple is rolling out the third deve",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/07/macOS-Tahoe.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
+      "title": "The iPhone Duo might have more hinge issues",
+      "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "pubDate": "2026-12-02T18:04:30-05:00",
+      "description": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affect",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
     }
   ]
 }

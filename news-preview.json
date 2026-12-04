@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-02T23:48:26.302Z",
+  "updatedAt": "2026-12-04T02:49:06.440Z",
   "items": [
     {
-      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-      "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-      "pubDate": "2026-12-02T18:27:44-05:00",
-      "description": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
+      "title": "Apple Says More Than 400,000 Apps Now Optimized for iPhone Duo",
+      "link": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/",
+      "pubDate": "Fri, 04 Dec 2026 02:03:55 +0000",
+      "description": "Apple's marketing chief Greg Joswiak today announced that more than 400,000 apps are now optimized for the iPhone Duo, up from 200,000 a few weeks ago . This refers to apps built with the iOS 27.1 SDK",
+      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Apps-feature.jpg",
+      "source": "MacRumors"
     },
     {
-      "title": "Proton Mail expands encrypted email content search to iOS",
-      "link": "https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/",
-      "pubDate": "Wed, 02 Dec 2026 23:24:14 +0000",
-      "description": "Users who rely on Proton’s email service to keep their communications private can now search the contents of their encrypted emails directly from the iOS app. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/proton-mail-search.jpg?quality=82&strip=all&w=1600",
+      "title": "Apple TV’s new Fraggle Rock holiday special now available to stream",
+      "link": "https://9to5mac.com/2026/12/03/apple-tvs-new-fraggle-rock-holiday-special-now-available-to-stream/",
+      "pubDate": "Fri, 04 Dec 2026 02:00:22 +0000",
+      "description": "Just weeks after the debut of “ Snoopy Presents: 12 Days of Snoopy ,” Apple TV is now streaming its second new holiday special of the season with “ Fraggle Rock: A Holiday Gift .” Watch the trailer be",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fraggle-2026.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
     },
     {
-      "title": "The iPhone Duo might have more hinge issues",
-      "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-      "pubDate": "2026-12-02T18:04:30-05:00",
-      "description": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affect",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
+      "title": "WhatsApp will make it harder for strangers to contact you by username",
+      "link": "https://9to5mac.com/2026/12/03/whatsapp-will-make-it-harder-for-strangers-to-contact-you-by-username/",
+      "pubDate": "Fri, 04 Dec 2026 01:34:48 +0000",
+      "description": "WhatsApp is now testing improvements to a privacy feature that lets users control who can contact them without knowing their phone number. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-01.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
     }
   ]
 }

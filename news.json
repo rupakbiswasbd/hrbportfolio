@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-06T09:50:07.225Z",
+  "updatedAt": "2026-12-07T10:56:02.876Z",
   "items": [
+    {
+      "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+      "link": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+      "pubDate": "2026-12-07T04:00:02-05:00",
+      "description": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spider-man-beyond-the-spider-verse.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+      "link": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/",
+      "pubDate": "Mon, 07 Dec 2026 01:20:18 +0000",
+      "description": "Apple this year began discussing \"how it would address the emerging world of AI agents,\" according to Bloomberg 's Mark Gurman. In his Power On newsletter today , however, Gurman said Apple's software",
+      "image": "https://images.macrumors.com/article-new/2026/12/iOS-27-on-iPhones.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "pubDate": "2026-12-06T20:05:21-05:00",
+      "description": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House b",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "pubDate": "2026-12-06T14:11:59-05:00",
+      "description": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get th",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "The uncredited father of the CD has died",
+      "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "pubDate": "2026-12-06T13:25:27-05:00",
+      "description": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Share iOS Simulator Flows with Designers and QA Engineers",
+      "link": "https://www.avanderlee.com/ai-development/share-ios-simulator-flows-with-designers-and-qa-engineers/",
+      "pubDate": "Sun, 06 Dec 2026 18:15:00 +0000",
+      "description": "You can share the iOS Simulator with designers and QA engineers without sending a build. With RocketSim 17, you record a flow of your app, publish it as a read-only web page, and send one link. Review",
+      "image": "https://swiftlee-banners.herokuapp.com/imagegenerator.php?title=Share+iOS+Simulator+Flows+with+Designers+and+QA+Engineers",
+      "source": "Antoine van der Lee"
+    },
+    {
+      "title": "AirPods Pro 3 Back in Stock at $149 All-Time Low Price, Plus AirPods 5 Hit $89",
+      "link": "https://www.macrumors.com/2026/12/06/airpods-pro-3-back-in-stock/",
+      "pubDate": "Sun, 06 Dec 2026 17:52:00 +0000",
+      "description": "AirPods Pro 3 returned to the all-time low holiday price of $149.00 today on Amazon, down from $249.00. This is the same great deal we tracked during Black Friday, and it's been a few days now",
+      "image": "https://images.macrumors.com/article-new/2026/12/airpods-holiday.jpeg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Apple Working on New Material Following 'FineWoven' and 'TechWoven'",
+      "link": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/",
+      "pubDate": "Sun, 06 Dec 2026 17:49:42 +0000",
+      "description": "In 2023, Apple stopped selling leather accessories and introduced a replacement material called \"FineWoven,\" but iPhone cases using this fabric were prone to scratches and stains . Apple went back to ",
+      "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-pro-max-techwoven.jpeg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "pubDate": "2026-12-06T11:21:15-05:00",
+      "description": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Apple developing new fake leather material to replace TechWoven: report",
+      "link": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
+      "pubDate": "Sun, 06 Dec 2026 15:21:36 +0000",
+      "description": "Bloomberg’s Mark Gurman today reports that Apple is developing a new material to potentially replace its current lineup of TechWoven iPhone cases and other accessories. The new fake leather material i",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Apple-TechWoven-iPhone-18-Pro.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple Watch Series 12 Returns to Black Friday Lows at $100 Off",
+      "link": "https://www.macrumors.com/2026/12/06/apple-watch-12-black-friday/",
+      "pubDate": "Sun, 06 Dec 2026 15:01:00 +0000",
+      "description": "Amazon's big $100 Black Friday discounts on the Apple Watch Series 12 have returned today, with prices starting at $299.00 for the 42mm GPS device, down from $399.00. All of these models h",
+      "image": "https://images.macrumors.com/article-new/2026/12/apple-watch-series-12-red.jpeg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?",
+      "link": "https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/",
+      "pubDate": "Sun, 06 Dec 2026 14:17:15 +0000",
+      "description": "The holiday shopping season is here, and Apple Watch is always a popular gift. Apple’s lineup includes the affordable Apple Watch SE 3 and the more advanced Apple Watch Series 12. Here’s how those two",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-watch-holiday-red.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "pubDate": "2026-12-06T09:00:00-05:00",
+      "description": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89",
+      "link": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/",
+      "pubDate": "Sun, 06 Dec 2026 13:47:06 +0000",
+      "description": "The Black Friday deals on AirPods aren’t slowing down. Today, AirPods Pro 3 have returned to their all-time low pricing at $149 , an incredible $100 off their usual price. Meanwhile, after dropping be",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/airpods-5-vs-airpods-pro-holiday.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "There are too many yearly app recaps",
+      "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "pubDate": "2026-12-06T08:00:00-05:00",
+      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268890_The_Stepback-_Year_in_reviews_are_getting_out_of_control_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
     {
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
@@ -42,14 +162,6 @@
       "source": "9to5Mac"
     },
     {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "pubDate": "2026-12-05T14:49:32-05:00",
-      "description": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
       "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
       "link": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
       "pubDate": "Sat, 05 Dec 2026 18:53:27 +0000",
@@ -84,7 +196,7 @@
     {
       "title": "Amazon Just Beat Black Friday: M6 MacBook Pro Drops to New Record Low",
       "link": "https://www.macrumors.com/2026/12/05/m6-macbook-pro-new-record-low/",
-      "pubDate": "Sat, 05 Dec 2026 16:23:23 +0000",
+      "pubDate": "Sat, 05 Dec 2026 16:23:12 +0000",
       "description": "Amazon has introduced a new record low price on the 14-inch M6 MacBook Pro with 24GB RAM and 1TB SSD, now available for $1,929.00 with an on-page coupon, down from $2,199.00. This beats the Bl",
       "image": "https://images.macrumors.com/article-new/2026/12/m6-macbook-pro-red.jpeg",
       "source": "MacRumors"
@@ -96,30 +208,6 @@
       "description": "Starting next year, residents of Connecticut will be able to add their driver's license or state ID to the Apple Wallet app on the iPhone and Apple Watch. The digital ID can be used to display proof o",
       "image": "https://images.macrumors.com/article-new/2024/04/apple-wallet-drivers-license-feature-iPhone-15-pro.jpg",
       "source": "MacRumors"
-    },
-    {
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "pubDate": "2026-12-05T11:00:00-05:00",
-      "description": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded th",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
-      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "pubDate": "2026-12-05T10:58:00-05:00",
-      "description": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "pubDate": "2026-12-05T10:00:00-05:00",
-      "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
     },
     {
       "title": "Apple @ Work: Claris brings AI agents to FileMaker, and that’s how most businesses will actually use AI",
@@ -136,22 +224,6 @@
       "description": "2026 is rapidly drawing to a close, with Black Friday and Cyber Week now in the rearview mirror and Apple seemingly having released its final hardware products of the year this week. We're also lookin",
       "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-05.jpg",
       "source": "MacRumors"
-    },
-    {
-      "title": "Solitaire is having a moment",
-      "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-      "pubDate": "2026-12-05T08:00:00-05:00",
-      "description": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiqui",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
-      "title": "A great new app for saving almost anything",
-      "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-      "pubDate": "2026-12-05T08:00:00-05:00",
-      "description": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
     },
     {
       "title": "Weekend Apple deals: AirPods 5 $89 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
@@ -176,14 +248,6 @@
       "description": "Siri AI finally arrives on HomePod mini 2, and it’s a big upgrade . This week on 9to5Mac Overtime, we test natural follow-up conversations and personal context with 27.3. We also share a few days of i",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-093.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "pubDate": "2026-12-04T18:32:35-05:00",
-      "description": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach in",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
     },
     {
       "title": "15 More iPhone Duo Apps Worth Trying",
@@ -426,22 +490,6 @@
       "source": "MacRumors"
     },
     {
-      "title": "WhatsApp Group Chats Now Work With Third-Party App in Europe",
-      "link": "https://www.macrumors.com/2026/12/04/whatsapp-group-chats-balsio-europe/",
-      "pubDate": "Fri, 04 Dec 2026 10:00:00 +0000",
-      "description": "WhatsApp users in the European Economic Area (EEA) can now participate in group conversations with people using a different messaging app for the first time. Balsio (formerly BirdyChat) today became t",
-      "image": "https://images.macrumors.com/article-new/2026/12/balsio-whatsapp-group-chats-16x9-1-scaled.jpg",
-      "source": "MacRumors"
-    },
-    {
-      "title": "Apple Says More Than 400,000 Apps Now Optimized for iPhone Duo",
-      "link": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/",
-      "pubDate": "Fri, 04 Dec 2026 02:03:43 +0000",
-      "description": "Apple's marketing chief Greg Joswiak today announced that more than 400,000 apps are now optimized for the iPhone Duo, up from 200,000 a few weeks ago . This refers to apps built with the iOS 27.1 SDK",
-      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Apps-feature.jpg",
-      "source": "MacRumors"
-    },
-    {
       "title": "Apple TV’s new Fraggle Rock holiday special now available to stream",
       "link": "https://9to5mac.com/2026/12/03/apple-tvs-new-fraggle-rock-holiday-special-now-available-to-stream/",
       "pubDate": "Fri, 04 Dec 2026 02:00:22 +0000",
@@ -466,28 +514,12 @@
       "source": "9to5Mac"
     },
     {
-      "title": "Apple's iPhone Game of the Year Isn't Optimized for iPhone Duo",
-      "link": "https://www.macrumors.com/2026/12/03/iphone-game-of-the-year-not-optimized/",
-      "pubDate": "Thu, 03 Dec 2026 23:38:05 +0000",
-      "description": "Apple today shared its picks for app and game of the year across platforms like the iPhone, iPad , Mac, and Apple TV . It turns out the iPhone Game of the Year, BALL x PIT, hasn't been updated for the",
-      "image": "https://images.macrumors.com/article-new/2026/12/iphone-duo-ball-x-pit-default-scaled.jpg",
-      "source": "MacRumors"
-    },
-    {
       "title": "LM Studio brings Gmail, Google Calendar, and Drive integration to its agentic AI app",
       "link": "https://9to5mac.com/2026/12/03/lm-studio-brings-gmail-google-calendar-and-drive-integration-to-its-agentic-ai-app/",
       "pubDate": "Thu, 03 Dec 2026 22:47:05 +0000",
       "description": "LM Studio Bionic users can now connect their Google accounts and use local or cloud-based AI models to manage their emails, schedule meetings, look up documents, and more. Here are the details. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/lmstudio-bionic.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "Four New Apple Arcade Games Available Today",
-      "link": "https://www.macrumors.com/2026/12/03/apple-arcade-plants-vs-zombies/",
-      "pubDate": "Thu, 03 Dec 2026 22:34:44 +0000",
-      "description": "Four new games are available on Apple Arcade starting today, including Plants vs. Zombies: Replanted, Solitaire(ish), Prince of Persia: The Lost Crown+, and LEGO DUPLO Playtime. Plants vs. Zombies: Re",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-arcade-plants-vs-zombies-scaled.jpg",
-      "source": "MacRumors"
     },
     {
       "title": "Finalist: A paper-inspired daily planner that combines tasks, calendar, habits, more",
@@ -1018,30 +1050,6 @@
       "source": "9to5Mac"
     },
     {
-      "title": "YouTube Recap 2026 rolling out with your multi-year scrapbook, trivia, and top fan status",
-      "link": "https://9to5google.com/2026/12/01/youtube-recap-2026/",
-      "pubDate": "Tue, 01 Dec 2026 15:26:59 +0000",
-      "description": "As the year winds down, YouTube Recap is back for 2026. This personalized story is rolling out globally starting today. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/YouTube-Recap-2026-cover.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "iOS 27 gave Apple Photos a new feature photographers have long wanted",
-      "link": "https://9to5mac.com/2026/12/01/ios-27-gave-apple-photos-a-new-feature-photographers-have-long-wanted/",
-      "pubDate": "Tue, 01 Dec 2026 14:53:29 +0000",
-      "description": "iOS 27 is packed with new features for Apple Photos, including a hidden addition photographers have long wanted: star ratings. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Russia’s VK returns to the App Store disguised as a pet app [U]",
-      "link": "https://9to5mac.com/2026/12/01/russias-vk-returns-to-the-app-store-disguised-as-a-pet-app/",
-      "pubDate": "Tue, 01 Dec 2026 14:45:40 +0000",
-      "description": "Back in June, Apple pulled VKontakte from the App Store. Now the Russian social network has returned, disguised as an app for pet owners, and it reached number two among free iPhone apps in the U.S. m",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/10/Latest-Apple-antitrust-case-in-Russia.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
       "title": "Apple launches its first (RED) products in three years",
       "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
       "pubDate": "Mon, 30 Nov 2026 21:27:12 +0000",
@@ -1296,14 +1304,6 @@
       "description": "How the ‘some’ keyword can be used to create clean APIs and abstractions when using generics, even outside the realm of SwiftUI.",
       "image": "https://www.swiftbysundell.com/images/social.png",
       "source": "Swift by Sundell"
-    },
-    {
-      "title": "How to reduce token usage in Claude Code, Codex, and Cursor",
-      "link": "https://www.avanderlee.com/ai-development/reduce-token-usage-claude-code-codex-cursor/",
-      "pubDate": "Mon, 28 Sep 2026 12:48:10 +0000",
-      "description": "{/ Converted from WordPress post 203613 by scripts/wp/convert.ts /} You can reduce token usage in Claude Code, Codex, and Cursor by guarding what your agent reads, not what it writes. I analyzed 1,674",
-      "image": "https://swiftlee-banners.herokuapp.com/imagegenerator.php?title=How+to+reduce+token+usage+in+Claude+Code%2C+Codex%2C+and+Cursor",
-      "source": "Antoine van der Lee"
     },
     {
       "title": "Why Swift is introducing a warning for weak captures within nested closures",

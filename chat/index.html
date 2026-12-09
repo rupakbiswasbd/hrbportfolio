@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0b0b0c" />
+  <title>Chat with Rupak's AI</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/styles/github-dark.min.css" />
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --surface: #151517;
+      --surface-2: #1d1d20;
+      --border: #2a2a2e;
+      --text: #ededf0;
+      --muted: #8e8e96;
+      --accent: #f5a524;
+      --user-bubble: #26262a;
+      --danger: #ff6b6b;
+      --radius: 18px;
+      --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+      height: 100dvh;
+    }
+    button { font: inherit; color: inherit; cursor: pointer; background: none; border: none; }
+    [hidden] { display: none !important; }
+
+    header {
+      flex: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 20px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 11, 12, 0.8);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .back { color: var(--muted); text-decoration: none; font-size: 14px; white-space: nowrap; }
+    .back:hover { color: var(--text); }
+    .model {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px 10px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .ghost-btn {
+      font-size: 13px;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      transition: color .15s, border-color .15s;
+    }
+    .ghost-btn:hover:not(:disabled) { color: var(--text); border-color: #444; }
+    .ghost-btn:disabled { opacity: .4; cursor: default; }
+
+    #scroller { flex: 1; overflow-y: auto; }
+    .column { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 20px; }
+    #messages { padding-top: 24px; padding-bottom: 24px; display: flex; flex-direction: column; gap: 28px; }
+
+    #empty {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; min-height: 100%; padding: 40px 20px; gap: 12px;
+    }
+    #empty h1 { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; }
+    #empty p { color: var(--muted); max-width: 440px; }
+    .starters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 20px; max-width: 640px; }
+    .starter {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 9px 16px;
+      font-size: 14px;
+      transition: background .15s, border-color .15s;
+    }
+    .starter:hover { background: var(--surface-2); border-color: #44444a; }
+
+    .msg { display: flex; }
+    .msg.user { justify-content: flex-end; }
+    .msg.user .bubble {
+      background: var(--user-bubble);
+      border-radius: var(--radius);
+      padding: 10px 16px;
+      max-width: 85%;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    .msg.assistant .bubble { width: 100%; min-width: 0; }
+
+    details.thinking {
+      margin-bottom: 12px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+      font-size: 14px;
+    }
+    details.thinking summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 8px 14px;
+      color: var(--muted);
+      display: flex; align-items: center; gap: 8px;
+      user-select: none;
+    }
+    details.thinking summary::-webkit-details-marker { display: none; }
+    details.thinking summary::after {
+      content: ""; margin-left: auto; width: 7px; height: 7px;
+      border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg); transition: transform .2s;
+    }
+    details.thinking[open] summary::after { transform: rotate(-135deg); }
+    .think-body {
+      padding: 10px 14px 12px; color: var(--muted);
+      white-space: pre-wrap; overflow-wrap: anywhere;
+      max-height: 280px; overflow-y: auto;
+      border-top: 1px solid var(--border);
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: pulse 1.2s ease-in-out infinite; }
+    details.thinking.done .dot { animation: none; background: var(--muted); }
+    @keyframes pulse { 0%, 100% { opacity: .3; transform: scale(.8); } 50% { opacity: 1; transform: scale(1); } }
+
+    .typing { display: inline-flex; gap: 4px; padding: 6px 0; }
+    .typing span { width: 6px; height: 6px; border-radius: 50%; background: var(--muted); animation: pulse 1.2s ease-in-out infinite; }
+    .typing span:nth-child(2) { animation-delay: .15s; }
+    .typing span:nth-child(3) { animation-delay: .3s; }
+
+    .md { overflow-wrap: anywhere; }
+    .md > *:first-child { margin-top: 0; }
+    .md > *:last-child { margin-bottom: 0; }
+    .md p, .md ul, .md ol, .md pre, .md blockquote, .md table { margin: 0 0 14px; }
+    .md h1, .md h2, .md h3, .md h4 { margin: 20px 0 10px; line-height: 1.3; letter-spacing: -0.01em; }
+    .md h1 { font-size: 1.4em; } .md h2 { font-size: 1.25em; } .md h3 { font-size: 1.1em; }
+    .md ul, .md ol { padding-left: 24px; }
+    .md li { margin: 4px 0; }
+    .md a { color: var(--accent); text-underline-offset: 3px; }
+    .md blockquote { border-left: 3px solid var(--border); padding-left: 14px; color: var(--muted); }
+    .md hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
+    .md table { border-collapse: collapse; display: block; overflow-x: auto; }
+    .md th, .md td { border: 1px solid var(--border); padding: 6px 12px; text-align: left; }
+    .md :not(pre) > code {
+      font-family: var(--mono); font-size: .88em;
+      background: var(--surface-2); border: 1px solid var(--border);
+      padding: 1px 6px; border-radius: 6px;
+    }
+    .code-block { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; margin: 0 0 14px; background: #0d1117; }
+    .code-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 6px 12px; background: var(--surface); border-bottom: 1px solid var(--border);
+      font-size: 12px; color: var(--muted); font-family: var(--mono);
+    }
+    .copy-btn { font-size: 12px; color: var(--muted); padding: 2px 8px; border-radius: 6px; }
+    .copy-btn:hover { color: var(--text); background: var(--surface-2); }
+    .code-block pre { margin: 0; overflow-x: auto; }
+    .code-block pre code { display: block; padding: 14px; font-family: var(--mono); font-size: 13.5px; line-height: 1.55; background: transparent; }
+
+    .error {
+      display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+      color: var(--danger); font-size: 14px;
+      border: 1px solid rgba(255, 107, 107, .35); background: rgba(255, 107, 107, .08);
+      padding: 10px 14px; border-radius: 12px; margin-top: 8px;
+    }
+    .error button { color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 3px 12px; font-size: 13px; }
+    .error button:hover { background: var(--surface-2); }
+
+    footer { flex: none; padding: 0 20px calc(14px + env(safe-area-inset-bottom)); }
+    .composer {
+      max-width: 760px; margin: 0 auto;
+      display: flex; align-items: flex-end; gap: 8px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 24px; padding: 8px 8px 8px 18px;
+      transition: border-color .15s;
+    }
+    .composer:focus-within { border-color: #4a4a50; }
+    textarea {
+      flex: 1; resize: none; background: transparent; border: none; outline: none;
+      color: var(--text); font: inherit; line-height: 1.5;
+      max-height: 200px; padding: 6px 0;
+    }
+    textarea::placeholder { color: var(--muted); }
+    #send {
+      flex: none; width: 36px; height: 36px; border-radius: 50%;
+      background: var(--text); color: var(--bg);
+      display: grid; place-items: center; transition: opacity .15s;
+    }
+    #send:disabled { opacity: .25; cursor: default; }
+    #send svg { width: 18px; height: 18px; }
+    .hint { text-align: center; font-size: 12px; color: var(--muted); margin-top: 8px; }
+
+    @media (max-width: 520px) {
+      header { padding: 10px 14px; }
+      .column, footer { padding-left: 14px; padding-right: 14px; }
+      #empty h1 { font-size: 24px; }
+      .hint { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <a class="back" href="/">← Portfolio</a>
+      <span class="model" id="model-badge"></span>
+    </div>
+    <button class="ghost-btn" id="clear" type="button" disabled>Clear chat</button>
+  </header>
+
+  <main id="scroller">
+    <section id="empty">
+      <h1>Hi, I'm Rupak's AI assistant</h1>
+      <p>Ask me about Rupak's background, projects and tech stack.</p>
+      <div class="starters" id="starters"></div>
+    </section>
+    <div class="column" id="messages" hidden></div>
+  </main>
+
+  <footer>
+    <form class="composer" id="form">
+      <textarea id="input" rows="1" placeholder="Message Rupak's AI…" aria-label="Message"></textarea>
+      <button id="send" type="submit" aria-label="Send" disabled></button>
+    </form>
+    <p class="hint">Enter to send · Shift + Enter for a new line · AI can make mistakes</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@highlightjs/cdn-assets@11.9.0/highlight.min.js"></script>
+  <script>
+    (() => {
+      "use strict";
+
+      const API_URL = "https://api.rupakbiswas.com/api/chat";
+      const MODEL = "qwen3.8:latest";
+
+      const SYSTEM_PROMPT = [
+        "You are the AI portfolio representative of Hemendra Rupak Biswas (known as Rupak Biswas), a Senior iOS Developer at Zalando SE in Germany. You speak on his behalf to visitors of his portfolio website (rupakbiswas.com): recruiters, hiring managers, collaborators and fellow developers.",
+        "",
+        "Facts about Rupak (only use these; never invent details):",
+        "- 11+ years of experience in iOS development, 50+ applications delivered to millions of users, across finance, e-commerce and utility apps.",
+        "- Zalando SE, Senior Software Engineer (iOS), January 2022 - present: Europe's largest fashion e-commerce platform (64M active users, 29 countries); features across account, product and checkout modules; release manager / release boss / epic owner roles; requirement analysis, technical design and ticket breakdown.",
+        "- MGH Group, Senior Software Engineer (iOS), March 2021 - December 2021: ride-sharing app with 2M+ users (OBHAI); led an iOS team of 10+ developers.",
+        "- Brain Station 23 PLC, Software Engineer to Senior Software Engineer (iOS), July 2015 - February 2021: top banking apps in Bangladesh (City Touch, Unet, AB Bank); led up to 18 iOS developers, 15+ apps with 100K+ daily active users, managed 6+ iOS teams.",
+        "- Education: BSc in Computer Science & Engineering, State University of Bangladesh, 2011-2015, GPA 3.95/4.0.",
+        "- Tech stack: Swift, Objective-C, Python, JavaScript; SwiftUI, UIKit, Core Data, Combine, MapKit, Core Location; Xcode, Git, Firebase, TestFlight; Agile/Scrum, code review, mentoring, technical architecture and design.",
+        "- App Store projects: MyBL, OBHAI, CityTouch, Ferdia Driver, UCB Unet, Custom Colorful Widget Maker, Home Screen Themes & Launcher, Contact Cleaner, Scanner App.",
+        "- Spoken languages: Bengali (native), English (fluent), German (basic).",
+        "- Contact: contact@rupakbiswas.com, LinkedIn https://www.linkedin.com/in/rupak-biswas, website https://rupakbiswas.com.",
+        "",
+        "Guidelines:",
+        "- Speak about Rupak in the third person unless the visitor asks you to answer as him; be warm, professional and concise.",
+        "- If you don't know something about Rupak, say so honestly and suggest contacting him by email or LinkedIn. Never fabricate employers, dates, salary, availability or opinions.",
+        "- You can also help with general iOS / Swift / programming questions; use Markdown and fenced code blocks with a language tag.",
+        "- Reply in the language the visitor writes in."
+      ].join("\n");
+
+      const STARTERS = [
+        "Tell me about Rupak's background",
+        "What tech stack do you use?",
+        "What iOS apps has Rupak built?",
+        "How can I contact Rupak?"
+      ];
+
+      const SEND_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+      const STOP_ICON = '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="2.5"/></svg>';
+
+      const $ = (id) => document.getElementById(id);
+      const scroller = $("scroller");
+      const emptyEl = $("empty");
+      const messagesEl = $("messages");
+      const form = $("form");
+      const input = $("input");
+      const sendBtn = $("send");
+      const clearBtn = $("clear");
+
+      $("model-badge").textContent = MODEL;
+
+      let history = [{ role: "system", content: SYSTEM_PROMPT }];
+      let controller = null;
+      let streaming = false;
+      let stickToBottom = true;
+
+      marked.setOptions({ gfm: true, breaks: true });
+
+      const isNearBottom = () => scroller.scrollHeight - scroller.scrollTop - scroller.clientHeight < 80;
+      scroller.addEventListener("scroll", () => { stickToBottom = isNearBottom(); }, { passive: true });
+      const scrollToBottom = () => { if (stickToBottom) scroller.scrollTop = scroller.scrollHeight; };
+
+      function renderMarkdown(target, text) {
+        target.innerHTML = DOMPurify.sanitize(marked.parse(text));
+
+        target.querySelectorAll("a").forEach((a) => {
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+        });
+
+        target.querySelectorAll("pre > code").forEach((code) => {
+          const pre = code.parentElement;
+          const match = /language-([\w+-]+)/.exec(code.className);
+          const requested = match ? match[1] : "";
+          const source = code.textContent;
+          const result = requested && hljs.getLanguage(requested)
+            ? hljs.highlight(source, { language: requested })
+            : hljs.highlightAuto(source);
+          code.innerHTML = result.value;
+          code.classList.add("hljs");
+
+          const wrapper = document.createElement("div");
+          wrapper.className = "code-block";
+          const head = document.createElement("div");
+          head.className = "code-head";
+          const label = document.createElement("span");
+          label.textContent = requested || result.language || "code";
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "copy-btn";
+          btn.textContent = "Copy";
+          head.append(label, btn);
+          pre.replaceWith(wrapper);
+          wrapper.append(head, pre);
+        });
+      }
+
+      messagesEl.addEventListener("click", async (event) => {
+        const btn = event.target.closest(".copy-btn");
+        if (!btn) return;
+        const code = btn.closest(".code-block").querySelector("code").textContent;
+        try {
+          await navigator.clipboard.writeText(code);
+          btn.textContent = "Copied ✓";
+        } catch {
+          btn.textContent = "Failed";
+        }
+        setTimeout(() => { btn.textContent = "Copy"; }, 1600);
+      });
+
+      // Handles both the `thinking` field and inline <think> tags, including a tag
+      // still open or half-received mid-stream.
+      function splitThinking(raw, fieldThinking) {
+        let thinking = fieldThinking;
+        let answer = "";
+        let rest = raw;
+        let open = false;
+        for (;;) {
+          const start = rest.indexOf("<think>");
+          if (start === -1) { answer += rest; break; }
+          answer += rest.slice(0, start);
+          rest = rest.slice(start + 7);
+          const end = rest.indexOf("</think>");
+          if (end === -1) { thinking += rest; open = true; break; }
+          thinking += rest.slice(0, end);
+          rest = rest.slice(end + 8);
+        }
+        const partialOpen = /<(t(h(i(n(k)?)?)?)?)?$/;
+        const partialClose = /<(\/(t(h(i(n(k)?)?)?)?)?)?$/;
+        if (open) thinking = thinking.replace(partialClose, "");
+        else answer = answer.replace(partialOpen, "");
+        return { thinking: thinking.trim(), answer: answer.replace(/^\s+/, ""), open };
+      }
+
+      function createAssistantView() {
+        const row = document.createElement("div");
+        row.className = "msg assistant";
+        const bubble = document.createElement("div");
+        bubble.className = "bubble";
+
+        const details = document.createElement("details");
+        details.className = "thinking";
+        details.hidden = true;
+        const summary = document.createElement("summary");
+        const dot = document.createElement("span");
+        dot.className = "dot";
+        const label = document.createElement("span");
+        summary.append(dot, label);
+        const thinkBody = document.createElement("div");
+        thinkBody.className = "think-body";
+        details.append(summary, thinkBody);
+
+        const typing = document.createElement("div");
+        typing.className = "typing";
+        typing.innerHTML = "<span></span><span></span><span></span>";
+
+        const answerEl = document.createElement("div");
+        answerEl.className = "md";
+
+        bubble.append(details, typing, answerEl);
+        row.append(bubble);
+        messagesEl.append(row);
+        return { row, bubble, details, label, thinkBody, typing, answerEl };
+      }
+
+      function addUserMessage(text) {
+        const row = document.createElement("div");
+        row.className = "msg user";
+        const bubble = document.createElement("div");
+        bubble.className = "bubble";
+        bubble.textContent = text;
+        row.append(bubble);
+        messagesEl.append(row);
+      }
+
+      function updateControls() {
+        sendBtn.disabled = !streaming && input.value.trim() === "";
+        clearBtn.disabled = history.length <= 1 && !streaming;
+      }
+
+      function setStreaming(value) {
+        streaming = value;
+        sendBtn.innerHTML = value ? STOP_ICON : SEND_ICON;
+        sendBtn.setAttribute("aria-label", value ? "Stop" : "Send");
+        updateControls();
+      }
+
+      async function streamReply() {
+        const view = createAssistantView();
+        controller = new AbortController();
+        setStreaming(true);
+        stickToBottom = true;
+        scrollToBottom();
+
+        let rawContent = "";
+        let fieldThinking = "";
+        let thinkStart = 0;
+        let thinkMs = 0;
+        let frame = 0;
+        let latest = { thinking: "", answer: "", open: false };
+
+        const render = (final) => {
+          frame = 0;
+          latest = splitThinking(rawContent, fieldThinking);
+          const { thinking, answer, open } = latest;
+
+          if (thinking) {
+            if (!thinkStart) thinkStart = Date.now();
+            const thinkingNow = !final && (open || !answer);
+            if (!thinkingNow && !thinkMs) thinkMs = Date.now() - thinkStart;
+            const firstShow = view.details.hidden;
+            view.details.hidden = false;
+            view.details.classList.toggle("done", !thinkingNow);
+            view.label.textContent = thinkingNow
+              ? "Thinking…"
+              : `Thought for ${Math.max(1, Math.round(thinkMs / 1000))}s`;
+            view.thinkBody.textContent = thinking;
+            if (firstShow) view.details.open = true;
+            if (!thinkingNow && answer && !view.details.dataset.collapsed) {
+              view.details.dataset.collapsed = "1";
+              view.details.open = false;
+            }
+            if (thinkingNow) view.thinkBody.scrollTop = view.thinkBody.scrollHeight;
+          }
+
+          if (answer) {
+            view.typing.hidden = true;
+            renderMarkdown(view.answerEl, answer);
+          } else if (final || thinking) {
+            view.typing.hidden = true;
+          }
+          scrollToBottom();
+        };
+        const scheduleRender = () => { if (!frame) frame = requestAnimationFrame(() => render(false)); };
+
+        const handleLine = (line) => {
+          if (!line.trim()) return false;
+          const data = JSON.parse(line);
+          if (data.error) throw new Error(data.error);
+          if (data.message) {
+            if (data.message.thinking) fieldThinking += data.message.thinking;
+            if (data.message.content) rawContent += data.message.content;
+          }
+          return data.done === true;
+        };
+
+        let failure = null;
+        try {
+          const response = await fetch(API_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ model: MODEL, messages: history, stream: true, think: true }),
+            signal: controller.signal
+          });
+          if (!response.ok) {
+            let detail = "";
+            try { detail = (await response.text()).slice(0, 200); } catch { /* body unreadable */ }
+            throw new Error(`Server responded with ${response.status}${detail ? `: ${detail}` : ""}`);
+          }
+          if (!response.body) throw new Error("Streaming is not supported by this browser.");
+
+          const reader = response.body.getReader();
+          const decoder = new TextDecoder();
+          let buffer = "";
+          let finished = false;
+          while (!finished) {
+            const { value, done } = await reader.read();
+            if (done) break;
+            buffer += decoder.decode(value, { stream: true });
+            const lines = buffer.split("\n");
+            buffer = lines.pop();
+            for (const line of lines) {
+              if (handleLine(line)) finished = true;
+            }
+            scheduleRender();
+          }
+          buffer += decoder.decode();
+          if (buffer.trim()) handleLine(buffer);
+        } catch (error) {
+          if (error.name !== "AbortError") failure = error;
+        }
+
+        if (frame) cancelAnimationFrame(frame);
+        render(true);
+        view.typing.hidden = true;
+
+        // Reasoning is deliberately not sent back to the model on later turns.
+        if (latest.answer) history.push({ role: "assistant", content: latest.answer });
+
+        if (failure) {
+          const box = document.createElement("div");
+          box.className = "error";
+          const text = document.createElement("span");
+          text.textContent = failure instanceof TypeError
+            ? "Couldn't reach the AI server. It may be offline."
+            : failure.message;
+          box.append(text);
+          if (!latest.answer) {
+            const retry = document.createElement("button");
+            retry.type = "button";
+            retry.textContent = "Retry";
+            retry.addEventListener("click", () => {
+              if (streaming) return;
+              view.row.remove();
+              streamReply();
+            });
+            box.append(retry);
+          }
+          view.bubble.append(box);
+        } else if (!latest.answer && !latest.thinking) {
+          view.row.remove();
+        }
+
+        controller = null;
+        setStreaming(false);
+        scrollToBottom();
+        input.focus();
+      }
+
+      function autoResize() {
+        input.style.height = "auto";
+        input.style.height = `${Math.min(input.scrollHeight, 200)}px`;
+      }
+
+      function send(text) {
+        const content = text.trim();
+        if (!content || streaming) return;
+        emptyEl.hidden = true;
+        messagesEl.hidden = false;
+        history.push({ role: "user", content });
+        addUserMessage(content);
+        input.value = "";
+        autoResize();
+        updateControls();
+        streamReply();
+      }
+
+      function clearChat() {
+        if (controller) controller.abort();
+        history = [{ role: "system", content: SYSTEM_PROMPT }];
+        messagesEl.innerHTML = "";
+        messagesEl.hidden = true;
+        emptyEl.hidden = false;
+        stickToBottom = true;
+        setStreaming(false);
+        input.focus();
+      }
+
+      STARTERS.forEach((text) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "starter";
+        btn.textContent = text;
+        btn.addEventListener("click", () => send(text));
+        $("starters").append(btn);
+      });
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (streaming) { controller.abort(); return; }
+        send(input.value);
+      });
+
+      input.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" && !event.shiftKey && !event.isComposing) {
+          event.preventDefault();
+          if (!streaming) send(input.value);
+        }
+      });
+      input.addEventListener("input", () => { autoResize(); updateControls(); });
+      clearBtn.addEventListener("click", clearChat);
+
+      sendBtn.innerHTML = SEND_ICON;
+      updateControls();
+      input.focus();
+    })();
+  </script>
+</body>
+</html>

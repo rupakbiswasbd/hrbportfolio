@@ -180,11 +180,12 @@
     details.thinking.done .dot { animation: none; background: var(--muted); }
     @keyframes pulse { 0%, 100% { opacity: .3; transform: scale(.8); } 50% { opacity: 1; transform: scale(1); } }
 
-    .typing { display: inline-flex; gap: 4px; padding: 6px 0; }
-    .typing span { width: 6px; height: 6px; border-radius: 50%; background: var(--muted); animation: pulse 1.2s ease-in-out infinite; }
-    .typing span:nth-child(2) { animation-delay: .15s; }
-    .typing span:nth-child(3) { animation-delay: .3s; }
-    .typing-hint { margin-left: 10px; font-size: 13px; color: var(--muted); align-self: center; }
+    .typing { display: flex; align-items: center; gap: 10px; padding: 6px 0; }
+    .dots { display: inline-flex; gap: 4px; }
+    .dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--muted); animation: pulse 1.2s ease-in-out infinite; }
+    .dots i:nth-child(2) { animation-delay: .15s; }
+    .dots i:nth-child(3) { animation-delay: .3s; }
+    .typing-hint { font-size: 13px; color: var(--muted); white-space: nowrap; }
 
     .md { overflow-wrap: anywhere; }
     .md > *:first-child { margin-top: 0; }
@@ -251,6 +252,9 @@
     @media (max-width: 520px) {
       header { padding: 10px 14px; }
       .column, footer { padding-left: 14px; padding-right: 14px; }
+      .composer { gap: 4px; padding-left: 8px; }
+      .think-toggle { padding: 0 10px; gap: 5px; font-size: 12px; }
+      textarea { min-width: 0; }
       #empty h1 { font-size: 24px; }
       .hint { display: none; }
     }
@@ -901,7 +905,10 @@
 
         const typing = document.createElement("div");
         typing.className = "typing";
-        typing.innerHTML = "<span></span><span></span><span></span>";
+        const dots = document.createElement("span");
+        dots.className = "dots";
+        dots.innerHTML = "<i></i><i></i><i></i>";
+        typing.append(dots);
         const typingHint = document.createElement("span");
         typingHint.className = "typing-hint";
         typingHint.hidden = true;

@@ -1,0 +1,1 @@
+import{n as e,t}from"./LanguageSwitcher--PU8UpZI.js";import{h as n}from"./radix-core-C5Kfv92p.js";var r=n(),i=()=>(0,r.jsxs)(`div`,{className:`hidden lg:flex fixed top-6 right-6 z-50 gap-3`,children:[(0,r.jsx)(t,{}),(0,r.jsx)(e,{})]});export{i as default};

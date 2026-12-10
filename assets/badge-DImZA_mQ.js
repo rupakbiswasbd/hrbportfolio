@@ -1,0 +1,1 @@
+import"./rolldown-runtime-9C0vUP4u.js";import{_ as e,h as t}from"./radix-core-C5Kfv92p.js";import{i as n,n as r}from"./index-G1K4EuQq.js";e();var i=t();function a({className:e,variant:t,...a}){return(0,i.jsx)(`div`,{className:n(r({variant:t}),e),...a})}export{a as t};

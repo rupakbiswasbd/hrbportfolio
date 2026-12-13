@@ -1,6 +1,158 @@
 {
-  "updatedAt": "2026-12-12T16:26:12.143Z",
+  "updatedAt": "2026-12-13T15:27:18.438Z",
   "items": [
+    {
+      "title": "iOS 28 could revamp iPhone multitasking, per report",
+      "link": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
+      "pubDate": "Sun, 13 Dec 2026 15:27:08 +0000",
+      "description": "As Apple ramps up work on iOS 28 , the company is reportedly focusing on improving the multitasking experience for iPhone users. The news comes as Apple debuted powerful new multitasking features spec",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-split-view-reminders.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "iOS 28 Rumored to Revamp iPhone's Multitasking System",
+      "link": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/",
+      "pubDate": "Sun, 13 Dec 2026 15:26:28 +0000",
+      "description": "In his Power On newsletter today , Bloomberg 's Mark Gurman said Apple is working on a \"multitasking rethink\" for iOS 28, but he did not provide any specific details about the planned changes. He said",
+      "image": "https://images.macrumors.com/article-new/2026/12/iPhone-App-Switcher-Gradient.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
+      "link": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+      "pubDate": "Sun, 13 Dec 2026 15:24:39 +0000",
+      "description": "Apple last redesigned the Apple Watch in 2024 with the Apple Watch Series 10, introducing the new thinner design language we have today. The other Apple Watches in the lineup, the SE and Ultra, have g",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-series-12-band-lineup.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Boox’s Picco takes the tiny e-reader crown",
+      "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+      "pubDate": "2026-12-13T10:00:00-05:00",
+      "description": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s atte",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Why I’m returning the hottest cameras of the year",
+      "link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+      "pubDate": "2026-12-13T09:00:00-05:00",
+      "description": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dji-osmo-pocket-4-3-insta360-luna-ultra-331A2705-10.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+      "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "pubDate": "2026-12-13T08:00:00-05:00",
+      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dune-3-promo-image.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Twelve South 2026 holiday deals up to 60% off: Airfly Drive CarPlay adapter, MagSafe chargers, more",
+      "link": "https://9to5mac.com/2026/12/13/twelve-south-holiday-deals-carplay-adapter-magsafe-chargers/",
+      "pubDate": "Sun, 13 Dec 2026 12:58:00 +0000",
+      "description": "Twelve South has been, and remains, among our favorite Apple gear accessory makers. And now, with its 2026 holiday sale officially going live today , we are catching some notable discounts across its ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Twelve-South-holiday-deals.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo",
+      "link": "https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo/",
+      "pubDate": "Sat, 12 Dec 2026 21:33:21 +0000",
+      "description": "If you’re an iPhone Duo owner like I am , you’ll constantly notice that most MagSafe accessories, whether that be a wallet or a battery bank, don’t fit on the iPhone Duo. Accessory makers are adapting",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04494-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
+      "link": "https://9to5mac.com/2026/12/12/indie-app-spotlight-tunelapse-creates-perfectly-tuned-playlists-for-your-commute/",
+      "pubDate": "Sat, 12 Dec 2026 20:30:00 +0000",
+      "description": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Let’",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/e1d16ebeede042e484735c580822b525d33af0aeb0a1822cc58066de51eb696d.png?w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Here’s why Apple TV gaming isn’t more prominent, despite the powerful hardware",
+      "link": "https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/",
+      "pubDate": "Sat, 12 Dec 2026 20:01:40 +0000",
+      "description": "For the past few years, Apple has made a renewed push for gaming across the ecosystem. Whether it be Cyberpunk 2077 on the Mac, Assassin’s Creed Mirage on the iPhone, or the plethora of Mac games that",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-tv-4k-4th-gen-color-2.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "pubDate": "2026-12-12T14:13:02-05:00",
+      "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perfor",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Here’s how I’m solving the iPhone Duo kickstand problem, without any bulk",
+      "link": "https://9to5mac.com/2026/12/12/iphone-duo-kickstand-solution-with-magsafe/",
+      "pubDate": "Sat, 12 Dec 2026 18:50:24 +0000",
+      "description": "If you’re like me and bought an iPhone Duo, you’re likely a bit disappointed by the options on the market to prop it up on a table. Apple’s official $129 folio with kickstand is expensive, flimsy, and",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/JPEG-image-3.jpeg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "pubDate": "2026-12-12T13:00:00-05:00",
+      "description": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as pos",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/glossyRAWshowcase.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "pubDate": "2026-12-12T12:24:57-05:00",
+      "description": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this w",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Ledger tells Taproot users to move funds",
+      "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "pubDate": "2026-12-12T12:20:14-05:00",
+      "description": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK428_CRYPTO_3_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Apple Pay gets another way to buy now and pay later",
+      "link": "https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/",
+      "pubDate": "Sat, 12 Dec 2026 17:03:02 +0000",
+      "description": "Apple Pay is gaining another buy now, pay later option for iPhone and iPad users in the US. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-pay-pay-later-paypal.webp?w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "AirPods 5 With Wireless Charging Case Hits $104 Low Price on Amazon [Update: Gone]",
+      "link": "https://www.macrumors.com/2026/12/12/airpods-5-wireless-104-low-price/",
+      "pubDate": "Sat, 12 Dec 2026 16:58:00 +0000",
+      "description": "Apple's AirPods 5 with Wireless Charging Case have dropped to a new all-time low price on Amazon today, available for $104.00 , down from $149.00. Amazon provides an estimated delivery date of",
+      "image": "https://images.macrumors.com/article-new/2026/12/airpods-5-glitter.jpeg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Apple Pay Now Lets You 'Pay Later' With PayPal",
+      "link": "https://www.macrumors.com/2026/12/12/paypal-pay-later-via-apple-pay/",
+      "pubDate": "Sat, 12 Dec 2026 16:55:53 +0000",
+      "description": "PayPal this week announced that its Pay Later feature is beginning to roll out to eligible U.S. customers as a buy-now, pay-later option when checking out with Apple Pay online and in apps on the iPho",
+      "image": "https://images.macrumors.com/article-new/2026/12/PayPal-Pay-Later-Apple-Pay.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Matic made the iPhone of robot vacuums, and now it’s giving us a look at what’s next",
+      "link": "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027/",
+      "pubDate": "Sat, 12 Dec 2026 16:33:49 +0000",
+      "description": "Matic already made what I consider the iPhone of robot vacuum and mop combos . Now Matic is teasing a new robot that can do more than clean floors. I’m super excited t learn more after watching this 3",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/otto-matic.webp?w=1600",
+      "source": "9to5Mac"
+    },
     {
       "title": "Apple Watch keeps getting smarter with three December app launches",
       "link": "https://9to5mac.com/2026/12/12/new-apple-watch-apps-december-2026/",
@@ -24,14 +176,6 @@
       "description": "Anthropic now has two iPhone apps that work with Apple CarPlay. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/claude-duet.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "AirPods 5 With Wireless Charging Case Hits $104 Low Price on Amazon",
-      "link": "https://www.macrumors.com/2026/12/12/airpods-5-wireless-104-low-price/",
-      "pubDate": "Sat, 12 Dec 2026 15:09:48 +0000",
-      "description": "Apple's AirPods 5 with Wireless Charging Case have dropped to a new all-time low price on Amazon today, available for $104.00 , down from $149.00. Amazon provides an estimated delivery date of",
-      "image": "https://images.macrumors.com/article-new/2026/12/airpods-5-glitter.jpeg",
-      "source": "MacRumors"
     },
     {
       "title": "Why the SpaceX-Tesla merger fell apart",
@@ -66,14 +210,6 @@
       "source": "The Verge"
     },
     {
-      "title": "Time to get back into Fortnite",
-      "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-      "pubDate": "2026-12-12T08:00:00-05:00",
-      "description": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Instal",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-155.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
       "title": "Apple holiday weekend deals: AirPods Pro 3 $100 off, Silver (RED) $130 off, MacBook $400+ off, more from $15",
       "link": "https://9to5mac.com/2026/12/12/apple-holiday-weekend-deals-airpods-macbook/",
       "pubDate": "Sat, 12 Dec 2026 12:56:14 +0000",
@@ -82,28 +218,12 @@
       "source": "9to5Mac"
     },
     {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "pubDate": "2026-12-12T07:00:00-05:00",
-      "description": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174",
-      "source": "The Verge"
-    },
-    {
       "title": "Modder Puts Working iOS 27 on GTA VI's In-Game Phone",
       "link": "https://www.macrumors.com/2026/12/11/ios-27-in-gta-vi/",
       "pubDate": "Sat, 12 Dec 2026 00:17:48 +0000",
       "description": "Jason and Lucia, the main characters in Grand Theft Auto VI, don't use an iPhone, but one player made a modification to force iOS 27 onto the in-game smartphone. X user BunnyRabbit said they were able",
       "image": "https://images.macrumors.com/article-new/2026/12/gta-vi-ios-27.jpg",
       "source": "MacRumors"
-    },
-    {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "pubDate": "2026-12-11T18:13:05-05:00",
-      "description": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed w",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
     },
     {
       "title": "Apple Pay gets you 35% off Domino’s pizza and more this weekend",
@@ -138,14 +258,6 @@
       "source": "9to5Mac"
     },
     {
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-      "pubDate": "2026-12-11T16:30:00-05:00",
-      "description": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
       "title": "WhatsApp is working on a long-requested media sharing feature",
       "link": "https://9to5mac.com/2026/12/11/whatsapp-is-working-on-a-long-requested-media-sharing-feature/",
       "pubDate": "Fri, 11 Dec 2026 21:19:57 +0000",
@@ -170,14 +282,6 @@
       "source": "MacRumors"
     },
     {
-      "title": "Matic is making a robot with arms",
-      "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "pubDate": "2026-12-11T15:46:00-05:00",
-      "description": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes,",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
       "title": "This one macOS setting has made my Downloads folder much less cluttered",
       "link": "https://9to5mac.com/2026/12/11/this-one-macos-setting-has-made-my-downloads-folder-much-less-cluttered/",
       "pubDate": "Fri, 11 Dec 2026 20:36:55 +0000",
@@ -200,22 +304,6 @@
       "description": "Strava subscribers can now access their personalized 2026 Year in Sport, which this year introduces a fun gamification element to the annual fitness recap. Here are the details. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/strava-2026-recap.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "The Verge’s 2026 holiday gift guide",
-      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "pubDate": "2026-12-11T15:00:00-05:00",
-      "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-      "pubDate": "2026-12-11T15:00:00-05:00",
-      "description": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.9",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
     },
     {
       "title": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
@@ -562,28 +650,12 @@
       "source": "9to5Mac"
     },
     {
-      "title": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix",
-      "link": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/",
-      "pubDate": "Thu, 10 Dec 2026 18:54:41 +0000",
-      "description": "With the HomeView 27.3 software update, the home hub now supports running Anthropic's Claude, OpenAI's ChatGPT, and more. If you have a HomeView and a connected iPhone running iOS 27.3, you'll see com",
-      "image": "https://images.macrumors.com/article-new/2026/12/HomeView-27.3-AI-Apps-Feature.jpg",
-      "source": "MacRumors"
-    },
-    {
       "title": "HomeView adds ChatGPT, Claude, Gemini apps with new update",
       "link": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
       "pubDate": "Thu, 10 Dec 2026 18:44:27 +0000",
       "description": "HomeView 27.3 released today as a new software update, and it introduces third-party AI chatbots to the HomeView including apps for ChatGPT, Claude, Gemini, and more. Here are the details. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/homeview-hand-touch.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "iPhone's New 'Restricted Mode' Can Block Apps If You Miss a Payment",
-      "link": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/",
-      "pubDate": "Thu, 10 Dec 2026 18:43:02 +0000",
-      "description": "Apple this week detailed a new \"Managed Financing\" option that is rolling out at participating resellers in some countries, starting with South Africa. Notably, if a customer purchases an iPhone with ",
-      "image": "https://images.macrumors.com/article-new/2026/12/iPhones-New-Restricted-Mode-Can-Block-Apps-If-You-Miss-a-Payment-Vertical.jpg",
-      "source": "MacRumors"
     },
     {
       "title": "Claude Duet drops waitlist, expands to more than 150 countries",
@@ -967,78 +1039,6 @@
       "pubDate": "Wed, 09 Dec 2026 00:28:49 +0000",
       "description": "Apple TV today celebrated a record-breaking 32 nominations for the 5th Annual Children’s & Family Emmy Awards, set to take place in 2027 on a yet-to-be-announced date. Here are the details. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/01/apple-tv-logo-black.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Apple’s experimental AI model lets users interact with video as it is generated",
-      "link": "https://9to5mac.com/2026/12/08/apples-experimental-ai-model-lets-users-interact-with-video-as-it-is-generated/",
-      "pubDate": "Tue, 08 Dec 2026 23:39:04 +0000",
-      "description": "Apple researchers have developed a new family of AI video generation models called FastFrames, designed to allow real-time interaction with AI-generated video. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fastframes-mac.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up",
-      "link": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
-      "pubDate": "Tue, 08 Dec 2026 22:15:06 +0000",
-      "description": "OpenAI has announced Dotmail, giving ChatGPT Dots their own email addresses. The feature lets you send your assistant a task, forward a thread or attachment, or CC it on a conversation without connect",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/chatgpt-app-icon-dark-openai.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Download NASA’s beautiful new Roman telescope wallpapers for your Apple devices",
-      "link": "https://9to5mac.com/2026/12/08/nasa-roman-wallpapers-iphone-ipad-mac/",
-      "pubDate": "Tue, 08 Dec 2026 21:58:08 +0000",
-      "description": "NASA’s newest space telescope delivered never-before-seen images of the universe this week. The best way to celebrate this human achievement is downloading these images as wallpapers for your iPhone, ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/NASA-Nancy-Grace-Roman-Space-Telescope-wallpapers.webp?w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Firefox expands its free built-in VPN to iOS, no account required",
-      "link": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/",
-      "pubDate": "Tue, 08 Dec 2026 21:45:48 +0000",
-      "description": "Mozilla today announced that it has started rolling out its free built-in VPN to Firefox users on iOS, offering 5GB of free VPN browsing per month without requiring an account. Here are the details. m",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/firefox-vpn.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Apple Intelligence has 20+ brand new features in iOS 27, here’s the full list",
-      "link": "https://9to5mac.com/2026/12/08/apple-intelligence-has-20-brand-new-features-in-ios-27-heres-the-full-list/",
-      "pubDate": "Tue, 08 Dec 2026 21:42:07 +0000",
-      "description": "iOS 27 includes many new features powered by the next generation of Apple Intelligence. Here are 20+ new Apple Intelligence features in iOS 27. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-intelligence.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "macOS 27.3 RC makes more changes to the new privacy Live Activity",
-      "link": "https://9to5mac.com/2026/12/08/macos-27-3-rc-makes-more-changes-to-the-new-privacy-live-activity/",
-      "pubDate": "Tue, 08 Dec 2026 21:38:19 +0000",
-      "description": "macOS 27.3 includes new privacy controls for Full Disk Access and System & App Protection Override. One part of this is a new indicator that appears when an app is controlling another app. This ha",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macOS-27.3-hero.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch",
-      "link": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
-      "pubDate": "Tue, 08 Dec 2026 21:01:48 +0000",
-      "description": "Bloomberg reports that Apple is aiming to launch the robotic version of the HomeView smart display by the end of next year, with a potential preview at WWDC in June. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-three-lyrics.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "LG’s new Apple Home indoor camera does something clever to protect your privacy",
-      "link": "https://9to5mac.com/2026/12/08/lgs-new-apple-home-indoor-camera-does-something-clever-to-protect-your-privacy/",
-      "pubDate": "Tue, 08 Dec 2026 20:26:07 +0000",
-      "description": "As part of the recently released Apple Home Collection lineup of smart home accessories, Apple and LG developed an indoor security camera with a clever feature that protects your privacy when you’re h",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/lg-indoor-camera.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Samsung’s Dynamic Island clone gets a hands-on leak [Video]",
-      "link": "https://9to5google.com/2026/12/08/samsungs-dynamic-island-clone-gets-a-hands-on-leak-video/",
-      "pubDate": "Tue, 08 Dec 2026 20:24:42 +0000",
-      "description": "As rumored, Samsung is preparing to bring its own take on Apple’s Dynamic Island feature in One UI 9.5 and, now, a hands-on leak shows off how it works. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/samsung-dynamic-island.jpg?quality=82&strip=all&w=1200",
       "source": "9to5Mac"
     },
     {

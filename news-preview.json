@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-14T16:48:00.055Z",
+  "updatedAt": "2026-12-15T21:09:28.288Z",
   "items": [
     {
-      "title": "iOS 27.4 Likely to Expand Siri AI's Expressive Voice to Australian English",
-      "link": "https://www.macrumors.com/2026/12/14/ios-27-4-siri-ai-expressive-voice-australian/",
-      "pubDate": "Mon, 14 Dec 2026 16:40:12 +0000",
-      "description": "iOS 27 allows you to customize the expressiveness and pace of Siri AI's voice on the iPhone 17 Pro, iPhone 17 Pro Max, iPhone Air, iPhone 18 Pro, and iPhone 18 Pro Max, but only for American English a",
-      "image": "https://images.macrumors.com/article-new/2026/07/Custom-Siri-Voice-Expressiveness-Feature.jpg",
+      "title": "You can now doodle your way through Apple’s SF Symbols library",
+      "link": "https://9to5mac.com/2026/12/15/you-can-now-doodle-your-way-through-apples-sf-symbols-library/",
+      "pubDate": "Tue, 15 Dec 2026 20:58:28 +0000",
+      "description": "While SF Symbols is a great resource for developers, finding the right icon among its nearly 7,500 options can get a bit tricky. With that in mind, Apple has introduced a few fun new ways to search th",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sf-symbols-doodle.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "iOS 27.3 gives Apple Notes a powerful new advantage",
+      "link": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/",
+      "pubDate": "Tue, 15 Dec 2026 20:52:43 +0000",
+      "description": "There’s no shortage of note-taking apps on the App Store, but Apple Notes has long been my favorite, and in iOS 27.3 it gains a new advantage: extensive app controls via Siri AI. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/notes-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple Shares Holiday Shipping Deadlines",
+      "link": "https://www.macrumors.com/2026/12/15/apple-shares-holiday-shipping-deadlines/",
+      "pubDate": "Tue, 15 Dec 2026 20:44:01 +0000",
+      "description": "Apple today updated its website to give holiday shipping deadlines in the United States and other countries. U.S. users need to order by December 22 for free delivery of in-stock items by December 24.",
+      "image": "https://images.macrumors.com/article-new/2026/11/hero_holiday_2026_yellow_feature-1.jpg",
       "source": "MacRumors"
-    },
-    {
-      "title": "iOS 27.4 will expand this advanced Siri AI feature, per leak",
-      "link": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/",
-      "pubDate": "Mon, 14 Dec 2026 16:34:59 +0000",
-      "description": "Apple is expected to launch the first iOS 27.4 beta this week, and per a new leak spotted by pdfu , it seems the update will bring Siri AI’s expressive voices feature to more users. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-4-icon-dark-fi.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "OpenAI teases mysterious livestream announcement today: ‘Dive in’",
-      "link": "https://9to5mac.com/2026/12/14/openai-teases-mysterious-livestream-announcement-today-dive-in/",
-      "pubDate": "Mon, 14 Dec 2026 16:34:58 +0000",
-      "description": "OpenAI is teasing a mysterious livestream announcement for today at 11 am PT. It’s currently not known what the company plans to reveal. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/chatgpt-blue.webp?w=1600",
-      "source": "9to5Mac"
     }
   ]
 }

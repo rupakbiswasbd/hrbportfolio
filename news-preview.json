@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-15T21:09:28.288Z",
+  "updatedAt": "2026-12-16T13:07:41.999Z",
   "items": [
     {
-      "title": "You can now doodle your way through Apple’s SF Symbols library",
-      "link": "https://9to5mac.com/2026/12/15/you-can-now-doodle-your-way-through-apples-sf-symbols-library/",
-      "pubDate": "Tue, 15 Dec 2026 20:58:28 +0000",
-      "description": "While SF Symbols is a great resource for developers, finding the right icon among its nearly 7,500 options can get a bit tricky. With that in mind, Apple has introduced a few fun new ways to search th",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sf-symbols-doodle.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
+      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
+      "link": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+      "pubDate": "2026-12-16T08:00:00-05:00",
+      "description": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week, Siri AI is finally on th",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7134.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
     },
     {
-      "title": "iOS 27.3 gives Apple Notes a powerful new advantage",
-      "link": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/",
-      "pubDate": "Tue, 15 Dec 2026 20:52:43 +0000",
-      "description": "There’s no shortage of note-taking apps on the App Store, but Apple Notes has long been my favorite, and in iOS 27.3 it gains a new advantage: extensive app controls via Siri AI. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/notes-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
+      "title": "ChatGPT’s desktop voice control is a wild glimpse of the future",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "pubDate": "2026-12-16T08:00:00-05:00",
+      "description": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
     },
     {
-      "title": "Apple Shares Holiday Shipping Deadlines",
-      "link": "https://www.macrumors.com/2026/12/15/apple-shares-holiday-shipping-deadlines/",
-      "pubDate": "Tue, 15 Dec 2026 20:44:01 +0000",
-      "description": "Apple today updated its website to give holiday shipping deadlines in the United States and other countries. U.S. users need to order by December 22 for free delivery of in-stock items by December 24.",
-      "image": "https://images.macrumors.com/article-new/2026/11/hero_holiday_2026_yellow_feature-1.jpg",
-      "source": "MacRumors"
+      "title": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
+      "link": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision",
+      "pubDate": "2026-12-16T07:50:16-05:00",
+      "description": "Post-credits scenes and stingers are an integral part of the Marvel cinematic experience, but that's about to change with Avengers: Doomsday. Citing confirmation from a Disney representative, IGN repo",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Avengers_TrailerPull.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
     }
   ]
 }

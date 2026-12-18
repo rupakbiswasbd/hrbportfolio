@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-17T08:00:03.174Z",
+  "updatedAt": "2026-12-18T07:42:34.439Z",
   "items": [
     {
-      "title": "Gemini agent is widely rolling out in 4 countries for free",
-      "link": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
-      "pubDate": "Thu, 17 Dec 2026 03:34:28 +0000",
-      "description": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&strip=all&w=1600",
+      "title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
+      "link": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/",
+      "pubDate": "Fri, 18 Dec 2026 03:18:29 +0000",
+      "description": "Repair site iFixit today took apart the OLED iPad mini to see how it differs from prior ‌iPad mini‌ models. Aside from an all-new ‌OLED‌ display panel and an acoustic display, the ",
+      "image": "https://images.macrumors.com/t/CLr1Eh52KdLhYIrNgBd24Ttx82Q=/2500x/article-new/2026/11/ipad-mini-8-black-friday.jpeg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
+      "link": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+      "pubDate": "Fri, 18 Dec 2026 02:58:07 +0000",
+      "description": "OpenAI is rolling out its first ChatGPT app for Apple Watch. You can now reach your Dot from your watch face or your Mac’s menu bar. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-apple-watch-app-dots.webp?w=1600",
       "source": "9to5Mac"
     },
     {
-      "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
-      "link": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
-      "pubDate": "Thu, 17 Dec 2026 00:09:01 +0000",
-      "description": "If you subscribe to Apple One , you’re already paying for Apple Arcade . What you might not realize is that even the Individual plan lets you share Apple Arcade with up to five other family members. S",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-arcade-games-icon.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
-      "link": "https://9to5mac.com/2026/12/16/daily-december-16-2026/",
-      "pubDate": "Wed, 16 Dec 2026 23:33:23 +0000",
-      "description": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for O",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "pubDate": "2026-12-17T21:01:55-05:00",
+      "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby res",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
     }
   ]
 }

@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-18T07:42:34.439Z",
+  "updatedAt": "2026-12-19T07:24:05.660Z",
   "items": [
     {
-      "title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
-      "link": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/",
-      "pubDate": "Fri, 18 Dec 2026 03:18:29 +0000",
-      "description": "Repair site iFixit today took apart the OLED iPad mini to see how it differs from prior ‌iPad mini‌ models. Aside from an all-new ‌OLED‌ display panel and an acoustic display, the ",
-      "image": "https://images.macrumors.com/t/CLr1Eh52KdLhYIrNgBd24Ttx82Q=/2500x/article-new/2026/11/ipad-mini-8-black-friday.jpeg",
-      "source": "MacRumors"
-    },
-    {
-      "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
-      "link": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
-      "pubDate": "Fri, 18 Dec 2026 02:58:07 +0000",
-      "description": "OpenAI is rolling out its first ChatGPT app for Apple Watch. You can now reach your Dot from your watch face or your Mac’s menu bar. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-apple-watch-app-dots.webp?w=1600",
+      "title": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
+      "link": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/",
+      "pubDate": "Sat, 19 Dec 2026 04:00:00 +0000",
+      "description": "If you’ve seen Avengers: Doomsday and want to get into the comics, Marvel’s 2015 Secret Wars series is a good place to start. You can read all nine issues on iPhone and iPad, and your library card may",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/marvel-comics-doctor-doom-ipad.webp?w=1568",
       "source": "9to5Mac"
     },
     {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "pubDate": "2026-12-17T21:01:55-05:00",
-      "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby res",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
+      "title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
+      "link": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
+      "pubDate": "Sat, 19 Dec 2026 01:56:53 +0000",
+      "description": "Meta is adding a new \"Interests\" connector to its Muse AI agent that will let Muse share a summary of user interests and shopping preferences with Facebook and Instagram for ad targeting, reports Axio",
+      "image": "https://images.macrumors.com/article-new/2026/12/meta-muse.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
+      "link": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/",
+      "pubDate": "Sat, 19 Dec 2026 01:54:37 +0000",
+      "description": "Apple has filed a motion to dismiss OpenAI’s counterclaims of trade secret theft and unfair competition in the lawsuit it brought against the ChatGPT maker earlier this year. Here are the details. mor",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-02.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
     }
   ]
 }

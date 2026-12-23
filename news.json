@@ -1,6 +1,462 @@
 {
-  "updatedAt": "2026-12-22T08:25:20.673Z",
+  "updatedAt": "2026-12-23T08:15:55.553Z",
   "items": [
+    {
+      "title": "This free Mac app lets you fling snow off your Dock and windows",
+      "link": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters/",
+      "pubDate": "Wed, 23 Dec 2026 03:34:27 +0000",
+      "description": "Snowy for Mac, the free app I wrote about last Christmas , now lets you fling snow around your desktop. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/snowy-mac-liquid-glass-winterscape.webp?w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "OLED iPad Air could be just a few months away, here’s what to expect",
+      "link": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
+      "pubDate": "Wed, 23 Dec 2026 02:08:58 +0000",
+      "description": "Apple still plans to introduce an OLED iPad Air in the first half of 2027, according to a new report from DigiTimes . Both the 11-inch and 13-inch models are expected to make the switch from LCD to OL",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/ipad-air-m4.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "ChatGPT Skydive has a Christmas lights Easter egg",
+      "link": "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/",
+      "pubDate": "Wed, 23 Dec 2026 00:53:40 +0000",
+      "description": "You can now string Christmas lights around the “Control computer” field in ChatGPT Skydive on your Mac. Here’s how to turn them on. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/skydive-christmas-lights.webp?w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Anyone can buy your home address right now – here’s how to fix that",
+      "link": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/",
+      "pubDate": "Tue, 22 Dec 2026 23:00:00 +0000",
+      "description": "You might expect your personal data to be protected by law, but that’s not the case in the US. Anyone can buy your addresses, phone numbers, email addresses together with details of highly-sensitive i",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/1200x628-Wide_Hero-exposed-discount.jpg?quality=82&strip=all&w=1200",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "pubDate": "2026-12-22T17:54:35-05:00",
+      "description": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts wi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
+      "link": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
+      "pubDate": "Tue, 22 Dec 2026 22:26:02 +0000",
+      "description": "If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any of your i",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple Health's $119 Lab Test: What It Gets Right and Wrong",
+      "link": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/",
+      "pubDate": "Tue, 22 Dec 2026 22:24:53 +0000",
+      "description": "The redesigned Apple Health app in iOS 27.3 has a new option to order a series of blood tests for $119, with the results added to the Health app to influence Health Age. Earlier this month, I paid",
+      "image": "https://images.macrumors.com/article-new/2026/12/apple-health-app.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
+      "link": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
+      "pubDate": "Tue, 22 Dec 2026 22:00:35 +0000",
+      "description": "Apple has expanded Enhanced Safety Alerts to iPhone users in Canada with iOS 27.3 . The feature lets Apple warn you about emergencies like earthquakes and floods over Wi-Fi or cellular data. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-enhanced-safety-alerts-canada.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "iPhone Duo keeps getting better with these Apple Arcade game updates",
+      "link": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
+      "pubDate": "Tue, 22 Dec 2026 21:48:30 +0000",
+      "description": "Two more Apple Arcade games now take advantage of both displays on iPhone Duo. Today’s updates bring our running list to 43 games and counting. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-landscape-edited.jpeg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
+      "link": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
+      "pubDate": "Tue, 22 Dec 2026 21:43:27 +0000",
+      "description": "Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with iOS 27.3.1 and iPadOS 27.3.1. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/iphone-17-pro-pro-max-orange-blue.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple News+ subscribers just got a new perk with macOS 27.3",
+      "link": "https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/",
+      "pubDate": "Tue, 22 Dec 2026 21:39:27 +0000",
+      "description": "With macOS 27.3 released last week, Apple News+ subscribers in select regions can finally enjoy a feature that has been available on the iPhone for years. Here’s what’s new. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-news-app-icon.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
+      "link": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
+      "pubDate": "Tue, 22 Dec 2026 21:21:35 +0000",
+      "description": "Apple says turning on Siri AI in the Home app could leave some third-party smart home accessories without Siri. The warning comes a week after HomePod software 27.3 brought Siri AI to HomePod mini 2. ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homepod-mini-2-pink-siri.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
+      "link": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
+      "pubDate": "Tue, 22 Dec 2026 20:27:02 +0000",
+      "description": "OpenAI is updating ChatGPT for Microsoft Office so you can start a conversation on your iPhone and pick up where you left off in Word, Excel, or PowerPoint on your Mac. It also works the other way aro",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-microsoft-office-excel-budget.png?w=1366",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "iOS 27 lets you use two iPhones with the same phone number",
+      "link": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
+      "pubDate": "Tue, 22 Dec 2026 20:21:24 +0000",
+      "description": "9to5Mac is brought to you by Tello Mobile. Switching to Tello Mobile can bring the cost of your plan down to as little as $5 a month, or an unlimited plan for just $25 a month, all on America’s larges",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iPhone-18-Pro-homescreen.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple ordered to publicly acknowledge App Store violations in South Korea",
+      "link": "https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea/",
+      "pubDate": "Tue, 22 Dec 2026 20:20:17 +0000",
+      "description": "Following a recent ruling by South Korea’s telecommunications regulator that resulted in a $15.5 million fine, Apple has published a mandatory disclosure of its App Store violations on its website. He",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Claude can now sign in to websites for you on iPhone and Mac",
+      "link": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
+      "pubDate": "Tue, 22 Dec 2026 20:07:05 +0000",
+      "description": "Anthropic is rolling out saved logins for Claude and Claude Duet on iPhone and Mac. If a task requires signing in to a website, Claude can now use a username and password you’ve saved for that site. m",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
+      "link": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/",
+      "pubDate": "Tue, 22 Dec 2026 19:55:35 +0000",
+      "description": "LM Studio is launching an iPhone and iPad version of Bionic, its agentic AI app that lets users leverage AI models for coding, research, and working with documents and files. Here are the details. mor",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bionic.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "pubDate": "2026-12-22T14:43:10-05:00",
+      "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any s",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "pubDate": "2026-12-22T14:33:44-05:00",
+      "description": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with re",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
+      "link": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
+      "pubDate": "Tue, 22 Dec 2026 19:15:11 +0000",
+      "description": "Apple’s Photos app recently started using SynthID watermarks for AI-edited content, but now with iOS 27.3 there’s another key change for greater AI transparency. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/photos-macos-27-golden-gate.webp?w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple rolls out updated macOS 27.4 beta 1, plus new betas for older macOS versions",
+      "link": "https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions/",
+      "pubDate": "Tue, 22 Dec 2026 18:57:02 +0000",
+      "description": "In a somewhat rare move, Apple is rolling out updated builds of macOS 27.4 beta 1 and its counterparts to developers and public beta testers, rather than releasing a second beta. Here are the details.",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macOS-27.4-b1.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple Seeds Revised First Betas of iOS 27.4 and More",
+      "link": "https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/",
+      "pubDate": "Tue, 22 Dec 2026 18:49:56 +0000",
+      "description": "Apple today seeded an updated first betas of upcoming iOS 27.4, iPadOS 27.4, macOS Golden Gate 27.4, watchOS 27.4, visionOS 27.4, tvOS 27.4, and HomePod Software 27.4 updates to developers for testing",
+      "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
+      "link": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
+      "pubDate": "Tue, 22 Dec 2026 18:44:17 +0000",
+      "description": "Apple has just released a revision to iOS 27.4 beta 1 and a variety of related updates. Here’s what we know so far. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "iPhone Air 2 is coming, here’s everything we know so far",
+      "link": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
+      "pubDate": "Tue, 22 Dec 2026 18:29:00 +0000",
+      "description": "Apple is working on a second-generation iPhone Air, and it could address several key limitations of the current model. Here’s everything we know about the iPhone Air 2, including features, release dat",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/09/iphone-17-air0000.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Grok Bot comes to iMessage with support for group chats",
+      "link": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
+      "pubDate": "Tue, 22 Dec 2026 18:19:54 +0000",
+      "description": "Grok Bot now works with iMessage. You can text your bot directly in Apple’s Messages app or add it to a group chat with friends. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-in-imessage.png?w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+      "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "pubDate": "2026-12-22T12:49:44-05:00",
+      "description": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Security Bite Podcast: A peak into today’s infostealers and how DADBOD catches them, with Stuart Ashenbrenner (Part 1)",
+      "link": "https://9to5mac.com/2026/12/22/security-bite-podcast-a-peak-into-todays-infostealers-and-how-dadbod-catches-them-with-stuart-ashenbrenner-part-1/",
+      "pubDate": "Tue, 22 Dec 2026 17:13:18 +0000",
+      "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to man",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Here’s everything new Apple TV has coming in January",
+      "link": "https://9to5mac.com/2026/12/22/heres-everything-new-apple-tv-has-coming-in-january-2/",
+      "pubDate": "Tue, 22 Dec 2026 16:36:18 +0000",
+      "description": "Apple TV will kick off the new year with three big series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/apple-tv-logo-mountains.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple Expected to Release These 18 New Products Next Year",
+      "link": "https://www.macrumors.com/2026/12/22/18-new-apple-products-coming-next-year/",
+      "pubDate": "Tue, 22 Dec 2026 16:31:01 +0000",
+      "description": "Following a jam-packed September to December that saw Apple unveil the iPhone Duo, HomeView, MacBook Pro with PROLED XDR display, new (RED) products, and so much more, the quiet holiday season is now ",
+      "image": "https://images.macrumors.com/article-new/2026/01/Apple-Event-Logo.jpeg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Deals: Apple Watch Series 12 $90 off, AirPods $89, MacBook up to $500 off, Find My gear, more",
+      "link": "https://9to5mac.com/2026/12/22/deals-apple-watch-series-12-airpods-macbook-find-my/",
+      "pubDate": "Tue, 22 Dec 2026 16:28:32 +0000",
+      "description": "Christmas is almost here, and there’s no telling when the $100 price drop on AirPods Pro 3 (also live at Best Buy for today only with in-store pickup) and the $89 all-time low on AirPods 5 will disapp",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-Apple-Watch-Series-12-AirPods-MacBook.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Things 3 Adds MCP Support on iPhone, iPad, and Mac",
+      "link": "https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/",
+      "pubDate": "Tue, 22 Dec 2026 16:00:11 +0000",
+      "description": "Cultured Code today released Things 3.26, bringing ChatGPT and Claude integration to its popular task management app for the iPhone, iPad , and Mac. The update adds support for the Model Context Proto",
+      "image": "https://images.macrumors.com/article-new/2026/12/things-3-mcp.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Things 3.26 lets ChatGPT and Claude manage your to-dos on Mac",
+      "link": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
+      "pubDate": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "description": "Things 3.26 is out today with a public beta that lets you connect ChatGPT and Claude to the task manager. On the Mac, you can ask either app to sort through your Things Inbox. On iPhone and iPad, you ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/cc-december-2026.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "pubDate": "2026-12-22T11:00:00-05:00",
+      "description": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Ama",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IWTV_S2_LESTAT_LH_0704_0847_RT-e1719353582863.webp?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Apple Health keeps evolving, here’s what’s new and coming next",
+      "link": "https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/",
+      "pubDate": "Tue, 22 Dec 2026 15:58:16 +0000",
+      "description": "Apple’s Health and Fitness apps just got some big upgrades in iOS 27.3, and more improvements are on the way. Here’s what’s new and coming soon. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/health-fitness-app-icons-ios-27.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac",
+      "link": "https://9to5mac.com/2026/12/22/happy-hour-622/",
+      "pubDate": "Tue, 22 Dec 2026 15:20:55 +0000",
+      "description": "Benjamin and Chance return for the penultimate episode of the year, with a big Ask9to5Mac segment covering your questions, about the future of Apple, AI, weather apps, and so much more. Also, Bloomber",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "pubDate": "2026-12-22T10:19:40-05:00",
+      "description": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety feature",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "New Linux Beta Supports MacBook Neo and M6 Macs",
+      "link": "https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6/",
+      "pubDate": "Tue, 22 Dec 2026 15:15:35 +0000",
+      "description": "Aurora Silicon today announced a public beta that lets users run Linux natively on the A18 Pro-powered MacBook Neo and most Macs with the M1 through to the M6 chips. Built on the Asahi Linux project, ",
+      "image": "https://images.macrumors.com/article-new/2026/03/MacBook-Neo-Feature-Pastel-1.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Apple explains how to take care of your iPhone Duo",
+      "link": "https://9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo/",
+      "pubDate": "Tue, 22 Dec 2026 14:45:50 +0000",
+      "description": "Apple has published a new support document outlining how to take care of the iPhone Duo. It includes cleaning instructions and best practices for the longevity of the inner display and hinge. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iphone-duo-front-display-hand.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Cheap stuff that doesn’t suck, take 4",
+      "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+      "pubDate": "2026-12-22T09:44:11-05:00",
+      "description": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
+      "link": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/",
+      "pubDate": "Tue, 22 Dec 2026 14:40:00 +0000",
+      "description": "iOS 27.3 brings the redesigned StandBy experience from iPhone Duo to other iPhones. But for some users, the most noticeable change is what’s missing. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/10/iOS-17-StandBy-01.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple's Christmas Gift Shipping Deadline Is Today",
+      "link": "https://www.macrumors.com/2026/12/22/apple-christmas-shipping-deadline/",
+      "pubDate": "Tue, 22 Dec 2026 14:37:23 +0000",
+      "description": "In the U.S., the deadline to order in-stock products from Apple's online store for standard delivery by December 24 is today. Then, starting tomorrow, select Apple Stores in the U.S. are expected to w",
+      "image": "https://images.macrumors.com/article-new/2024/11/Apple-Logo-Gift-feature.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Apple Forced to Declare App Store Violations on Its Own Website",
+      "link": "https://www.macrumors.com/2026/12/22/apple-app-store-violations-on-website/",
+      "pubDate": "Tue, 22 Dec 2026 14:31:41 +0000",
+      "description": "Apple has posted a government-mandated statement on its own website detailing how its App Store practices violated South Korean law. Visitors to the App Store page on Apple's South Korean website now ",
+      "image": "https://images.macrumors.com/article-new/2021/08/General-App-Store-South-Korea-Feature-Feature.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Watch the Apple Music teaser video for Jay-Z’s Super Bowl Halftime Show",
+      "link": "https://9to5mac.com/2026/12/22/watch-the-apple-music-teaser-video-for-jay-zs-super-bowl-halftime-show/",
+      "pubDate": "Tue, 22 Dec 2026 14:14:17 +0000",
+      "description": "Apple Music has posted a teaser video for Jay-Z’s Super Bowl Halftime Show taking place on February 14. Other performers are Mariah Carey, Lainey Wilson, and John Legend. The teaser video briefly tell",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Watch-the-Apple-Music-teaser-video-for-Jay-Zs-Super-Bowl-Halftime-Show.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "pubDate": "2026-12-22T09:09:36-05:00",
+      "description": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks a",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Apple Music Shares Super Bowl LXI Halftime Show Teaser",
+      "link": "https://www.macrumors.com/2026/12/22/apple-music-shares-2027-super-bowl-teaser/",
+      "pubDate": "Tue, 22 Dec 2026 13:49:23 +0000",
+      "description": "Apple Music has shared a new teaser for the Super Bowl LXI Halftime Show, which Jay-Z will headline for the first time. The one-minute video, titled \"The Distance,\" was shot at Brooklyn's Marcy Projec",
+      "image": "https://images.macrumors.com/t/Y-F4AgfgTgdfY5dGj2lnJ1AElwQ=/1600x/article-new/2026/12/apple-music-halftime-show-jay-z.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Apple Appears to Have Ended iOS 26 Security Updates for iPhones",
+      "link": "https://www.macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates/",
+      "pubDate": "Tue, 22 Dec 2026 13:29:17 +0000",
+      "description": "If you're still running iOS 26 on your iPhone, it appears you'll now need to upgrade to iOS 27 to get Apple's latest security fixes. Apple yesterday released iOS 27.3.1 for the iPhone 11 and later, al",
+      "image": "https://images.macrumors.com/article-new/2025/06/iOS-26-Feature.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "pubDate": "2026-12-22T08:27:18-05:00",
+      "description": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on De",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "The MacRumors Show Now Available Ad-Free With Bonus Episodes",
+      "link": "https://www.macrumors.com/2026/12/22/the-macrumors-show-subscriptions/",
+      "pubDate": "Tue, 22 Dec 2026 13:12:07 +0000",
+      "description": "The MacRumors Show podcast is now available ad-free on Apple Podcasts and YouTube , with special bonus episodes to follow in the new year. In response to feedback from listeners, we're introducing sev",
+      "image": "https://images.macrumors.com/article-new/2026/12/the-macrumors-show.png",
+      "source": "MacRumors"
+    },
+    {
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "pubDate": "2026-12-22T08:00:00-05:00",
+      "description": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser wit",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "In a year of Apple price hikes, AirPods 5 surprised by offering more for less",
+      "link": "https://9to5mac.com/2026/12/22/in-a-year-of-apple-price-hikes-airpods-5-surprised-by-offering-more-for-less/",
+      "pubDate": "Tue, 22 Dec 2026 12:59:00 +0000",
+      "description": "This was the year when the RAMpocalypse was truly felt by the Apple customer base, with multiple price rises across iPhone, Mac, iPad and even the Apple TV and HomePod lineup saw major price hikes. Ho",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/airpods-5-better-than-ever.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple Pay Adds Installment Plans in the UAE",
+      "link": "https://www.macrumors.com/2026/12/22/apple-pay-adds-installment-plans-in-the-uae/",
+      "pubDate": "Tue, 22 Dec 2026 12:51:38 +0000",
+      "description": "Apple today announced that Wio Bank is the first card issuer in the United Arab Emirates to offer installment plans via Apple Pay . Eligible Wio Personal credit cardholders can select \"Pay Later\" at c",
+      "image": "https://images.macrumors.com/article-new/2023/11/apple-pay-feature-dynamic-island.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
+      "link": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/",
+      "pubDate": "Tue, 22 Dec 2026 12:44:16 +0000",
+      "description": "AI-assisted coding work is producing some impressive and sometimes surprising results – among them, managing to get iOS 27 running on an Android phone. To be clear, this isn’t an emulator, it’s the re",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27-running-on-a-Samsung-Galaxy-S26-without-an-emulator.webp?w=1376",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple Tests Reversing the Order of Photos in Your Library",
+      "link": "https://www.macrumors.com/2026/12/22/apple-tests-reversing-photos-order/",
+      "pubDate": "Tue, 22 Dec 2026 12:18:04 +0000",
+      "description": "Apple is testing a change to the Photos app that would move your most recent photos and videos from the bottom of your photo library to the top. In a video posted to X , code researcher \"pdfu\" demonst",
+      "image": "https://images.macrumors.com/article-new/2025/08/iOS-26-Glass-Photos-Feature.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "iPhone 18 camera changes intended to cut costs, says leaker",
+      "link": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/",
+      "pubDate": "Tue, 22 Dec 2026 12:15:11 +0000",
+      "description": "Last week gave us a look at some iPhone 18 dummy models with a notable change: the camera bump is completely missing, with the two lenses protruding directly from the back of the case. We now have a p",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZxySAqagAA_oBl.webp?w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Massive AT&T data breach to cost carrier $371M, customers get $177M of it",
+      "link": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
+      "pubDate": "Tue, 22 Dec 2026 11:57:17 +0000",
+      "description": "A massive AT&T data breach back in 2024 saw hackers obtain the personal data of almost all the carrier’s customers. That data included not only customer phone numbers, but also records of who cont",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Massive-ATT-data-breach-to-cost-carrier-371M.webp?w=1500",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple @ Work Podcast: What 23 years of Mac consulting teaches you about vendors, device management, and AI support",
+      "link": "https://9to5mac.com/2026/12/22/apple-work-podcast-what-23-years-of-mac-consulting-teaches-you-about-vendors-device-management-and-ai-support/",
+      "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
+      "description": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Arc Browser for Mac and Windows Shuts Down Today",
+      "link": "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/",
+      "pubDate": "Tue, 22 Dec 2026 09:00:08 +0000",
+      "description": "The Browser Company is shutting down its Arc web browser for Mac and Windows today to focus on its AI-powered successor, Dia. The company says it will deactivate all Arc accounts today and delete the ",
+      "image": "https://images.macrumors.com/t/KFbCWGKYAs3v-cMdDfqyX2cn0KM%3D/400x0/article-new/2026/12/arc-logo-hero-2560x1440-1.jpg?lossy=",
+      "source": "MacRumors"
+    },
     {
       "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
       "link": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
@@ -18,36 +474,12 @@
       "source": "9to5Mac"
     },
     {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "pubDate": "2026-12-21T18:05:26-05:00",
-      "description": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House v",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
-      "title": "Congress approves warrantless surveillance — but swears change is coming",
-      "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-      "pubDate": "2026-12-21T17:37:01-05:00",
-      "description": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets t",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
       "title": "This hidden Safari setting is a must for anyone who uses profiles",
       "link": "https://9to5mac.com/2026/12/21/this-hidden-safari-setting-is-a-must-for-anyone-who-uses-profiles/",
       "pubDate": "Mon, 21 Dec 2026 22:08:13 +0000",
       "description": "If you use Safari profiles to keep your personal and work browsing history and sessions separate, there’s a little-known setting that lets you automatically open links from other apps in the Safari pr",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/safari-27.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "pubDate": "2026-12-21T16:42:20-05:00",
-      "description": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has V",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
     },
     {
       "title": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
@@ -80,14 +512,6 @@
       "description": "It was a big year for Apple, with the transition from Tim Cook to John Ternus and the release of a long list of new products. As we wrap up 2026, we're sharing our picks for Apple's best products. Sub",
       "image": "https://images.macrumors.com/t/Cio-w2bTGz00i2ul3nb6p9hQy3c=/2500x/article-new/2026/12/Apples-Product-of-the-Year-Thumb-1.jpg",
       "source": "MacRumors"
-    },
-    {
-      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-      "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-      "pubDate": "2026-12-21T15:50:41-05:00",
-      "description": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
     },
     {
       "title": "Apple TV just broke viewership records with two new premieres",
@@ -134,7 +558,7 @@
       "link": "https://9to5mac.com/2026/12/21/apple-will-launch-22-new-products-next-year-heres-whats-coming/",
       "pubDate": "Mon, 21 Dec 2026 19:53:21 +0000",
       "description": "Apple has a huge roadmap of new products rumored to launch in 2027. Here’s everything that’s coming next year. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&strip=all&w=1600",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-store-austin-john-ternus-deidre-duo-launch.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
     },
     {
@@ -152,14 +576,6 @@
       "description": "Prepping for Q1 work travel means packing chargers for your iPhone, Apple Watch, and AirPods, and that usually means three cables and at least two wall plugs. The Anker MagGo 3-in-1 foldable charger r",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley_3bdf4e.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "pubDate": "2026-12-21T14:00:00-05:00",
-      "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about th",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
     },
     {
       "title": "Apple releases macOS Golden Gate 27.3.1, alongside updates to older macOS versions [U]",
@@ -202,22 +618,6 @@
       "source": "9to5Mac"
     },
     {
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-      "pubDate": "2026-12-21T12:57:29-05:00",
-      "description": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "pubDate": "2026-12-21T12:22:16-05:00",
-      "description": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
       "title": "Google releases Antigravity app on Android and iPhone",
       "link": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
       "pubDate": "Mon, 21 Dec 2026 16:53:06 +0000",
@@ -258,28 +658,12 @@
       "source": "MacRumors"
     },
     {
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-      "pubDate": "2026-12-21T10:45:26-05:00",
-      "description": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
       "title": "Declarative data pipelines with Swift result builders",
       "link": "https://www.swiftbysundell.com/articles/declarative-data-pipelines-with-swift-result-builders",
       "pubDate": "Mon, 21 Dec 2026 16:45:00 +0100",
       "description": "Exploring a somewhat lesser-known aspect of Swift’s result builders feature, which enables us to build declarative data pipelines with a very neat, SwiftUI-like syntax.",
       "image": "https://www.swiftbysundell.com/images/social.png",
       "source": "Swift by Sundell"
-    },
-    {
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-      "pubDate": "2026-12-21T10:42:24-05:00",
-      "description": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
     },
     {
       "title": "The hardware and software reasons for photographers to choose iPhone over Android",
@@ -296,30 +680,6 @@
       "description": "iOS 27 introduced a wide variety of new features across many Apple apps, including Messages . Here are two recent upgrades for Messages that the app really needed. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "iPhone 18 Rumored to Drop Sculpted Glass Back to Cut Costs",
-      "link": "https://www.macrumors.com/2026/12/21/iphone-18-to-drop-sculpted-glass-back/",
-      "pubDate": "Mon, 21 Dec 2026 15:15:42 +0000",
-      "description": "Apple plans to use a thin sheet of glass for the back of the standard iPhone 18 to reduce manufacturing costs, according to the Chinese leaker known as \" Fixed Focus Digital .\" Image via Vadim Yuryev ",
-      "image": "https://images.macrumors.com/article-new/2026/12/iphone-18-dummy-model.jpg",
-      "source": "MacRumors"
-    },
-    {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "pubDate": "2026-12-21T10:00:00-05:00",
-      "description": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising prod",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
-      "title": "30 Years Ago: Apple Acquires NeXT and Brings Back Steve Jobs",
-      "link": "https://www.macrumors.com/2026/12/21/30-years-ago-apple-brings-back-steve-jobs/",
-      "pubDate": "Mon, 21 Dec 2026 14:36:39 +0000",
-      "description": "Yesterday marked the 30th anniversary of Apple announcing it had agreed to acquire NeXT for $400 million. The stunning move brought Steve Jobs back to Apple more than a decade after he left the co",
-      "image": "https://images.macrumors.com/article-new/2026/12/Apple-NeXT-Logos.jpg",
-      "source": "MacRumors"
     },
     {
       "title": "Apple Photos could soon get another app redesign, here’s what it looks like",
@@ -346,22 +706,6 @@
       "source": "9to5Mac"
     },
     {
-      "title": "You Can Still Get the M5 MacBook Air In Time for Christmas at $300 Off",
-      "link": "https://www.macrumors.com/2026/12/21/m5-macbook-air-at-300-off/",
-      "pubDate": "Mon, 21 Dec 2026 13:49:52 +0000",
-      "description": "Amazon today is back with low prices on multiple models of the M5 MacBook Air, with as much as $300 off the computer . Even better, all of these deals come with guaranteed Christmas delivery as of",
-      "image": "https://images.macrumors.com/article-new/2026/12/macbook-air-glitter.jpeg",
-      "source": "MacRumors"
-    },
-    {
-      "title": "Today Is the Last Day to Claim Your Share of Apple's Siri AI Settlement",
-      "link": "https://www.macrumors.com/2026/12/21/siri-ai-settlement-claims-end-today/",
-      "pubDate": "Mon, 21 Dec 2026 13:48:37 +0000",
-      "description": "In May, Apple agreed to pay $250 million to settle a U.S. class action lawsuit over Siri AI's delayed launch, and today is the final day to submit a claim through the settlement website . The exac",
-      "image": "https://images.macrumors.com/article-new/2026/11/Siri-AI-Icon.jpeg",
-      "source": "MacRumors"
-    },
-    {
       "title": "How I review coding agent work on my Mac mini from my phone",
       "link": "https://www.avanderlee.com/ai-development/review-coding-agent-work-mac-mini-phone/",
       "pubDate": "Mon, 21 Dec 2026 13:30:00 +0000",
@@ -376,14 +720,6 @@
       "description": "OpenAI’s Skydive appears to give an incredible new way to turn your Mac or iPhone into a remarkably intelligent agent. The company’s video was almost jaw-dropping in its capabilities. However, the exp",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Open-Ai-Skydive-costs-and-risks.webp?w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "Apple Released the Original AirPods Over 10 Years Ago",
-      "link": "https://www.macrumors.com/2026/12/21/apple-released-the-original-airpods-10-years-ago/",
-      "pubDate": "Mon, 21 Dec 2026 13:03:01 +0000",
-      "description": "Saturday marked 10 years since the original AirPods reached customers , just six days before Christmas in 2016. Apple unveiled AirPods at its September 7 event, shortly after confirming that the iPhon",
-      "image": "https://images.macrumors.com/article-new/2022/12/Original-AirPods-iPhone-7.jpeg",
-      "source": "MacRumors"
     },
     {
       "title": "Halide developer weighs in on whether the iPhone Duo cameras are good enough",
@@ -490,36 +826,12 @@
       "source": "9to5Mac"
     },
     {
-      "title": "Amazon's Final Pre-Holiday Sale Features Deals on Electronics, Accessories, and More",
-      "link": "https://www.macrumors.com/2026/12/19/amazons-super-saturday-sale/",
-      "pubDate": "Sat, 19 Dec 2026 15:39:05 +0000",
-      "description": "Amazon today kicked off its \"Super Saturday\" event , which marks the final Saturday for holiday shopping before Christmas arrives next week. This event is full of gift ideas across numerous categories",
-      "image": "https://images.macrumors.com/article-new/2026/11/hisense-tv-black-friday.jpeg",
-      "source": "MacRumors"
-    },
-    {
-      "title": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
-      "link": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations/",
-      "pubDate": "Sat, 19 Dec 2026 15:34:35 +0000",
-      "description": "Apple has announced that its retail store at the King of Prussia shopping mall in the Philadelphia, Pennsylvania area will temporarily close for renovations on Saturday, January 9 at 9 p.m. local time",
-      "image": "https://images.macrumors.com/article-new/2026/12/Apple-King-of-Prussia-scaled.jpeg",
-      "source": "MacRumors"
-    },
-    {
       "title": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
       "link": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/",
       "pubDate": "Sat, 19 Dec 2026 14:25:00 +0000",
       "description": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary ",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
-      "link": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/",
-      "pubDate": "Sat, 19 Dec 2026 14:00:12 +0000",
-      "description": "Barring any last-minute surprises, Apple's final releases of 2026 arrived this week in the form of iOS 27.3 and related updates. The updates delivered a number of new features, although a couple of Ap",
-      "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-19a.jpg",
-      "source": "MacRumors"
     },
     {
       "title": "Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more",
@@ -538,28 +850,12 @@
       "source": "9to5Mac"
     },
     {
-      "title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
-      "link": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
-      "pubDate": "Sat, 19 Dec 2026 01:56:53 +0000",
-      "description": "Meta is adding a new \"Interests\" connector to its Muse AI agent that will let Muse share a summary of user interests and shopping preferences with Facebook and Instagram for ad targeting, reports Axio",
-      "image": "https://images.macrumors.com/article-new/2026/12/meta-muse.jpg",
-      "source": "MacRumors"
-    },
-    {
       "title": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
       "link": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/",
       "pubDate": "Sat, 19 Dec 2026 01:54:37 +0000",
       "description": "Apple has filed a motion to dismiss OpenAI’s counterclaims of trade secret theft and unfair competition in the lawsuit it brought against the ChatGPT maker earlier this year. Here are the details. mor",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-02.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "Govee Security Flaws Exposed 37 Million Smart Home Devices",
-      "link": "https://www.macrumors.com/2026/12/18/govee-security-flaws/",
-      "pubDate": "Sat, 19 Dec 2026 01:15:37 +0000",
-      "description": "Serious security flaws in the Govee app could have let a hacker access 37 million Govee devices worldwide, reports The Verge . Luckily, the hacker who found the flaws shared them with Govee instead of",
-      "image": "https://images.macrumors.com/article-new/2026/03/govee-chromatic-lights-1.jpg",
-      "source": "MacRumors"
     },
     {
       "title": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
@@ -570,28 +866,12 @@
       "source": "9to5Mac"
     },
     {
-      "title": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model",
-      "link": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/",
-      "pubDate": "Fri, 18 Dec 2026 23:07:29 +0000",
-      "description": "OpenAI today announced a new voice model, GPT-Live–1.2. The model gains live video, so it can listen, speak, and see all at once. Users can send live video from the iPhone's camera or use screen shari",
-      "image": "https://images.macrumors.com/article-new/2025/12/openai-logo-blue.jpg",
-      "source": "MacRumors"
-    },
-    {
       "title": "Apple News+ puzzles are now available in more countries",
       "link": "https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries/",
       "pubDate": "Fri, 18 Dec 2026 22:42:00 +0000",
       "description": "Among the many new features Apple introduced with this Monday’s release of iOS 27.3 and its counterparts is an expansion of its Apple News+ puzzle collection, which had previously been limited to the ",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/05/crossword-quartiles-games.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "Petlibro Luma Review: Three Kittens vs. an Automatic Litter Box With an AI Camera",
-      "link": "https://www.macrumors.com/review/petlibro-luma/",
-      "pubDate": "Fri, 18 Dec 2026 21:55:42 +0000",
-      "description": "Petlibro's Luma is an iPhone-connected smart litter box that cleans waste automatically and keeps track of cat health and weight. I've been testing the Luma for about two months now, subjecting it to ",
-      "image": "https://images.macrumors.com/article-new/2026/12/petlibro-luma-litter-box.jpg",
-      "source": "MacRumors"
     },
     {
       "title": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
@@ -608,14 +888,6 @@
       "description": "iOS 27.3 launched this week with an all-new Apple Health experience , but it’s only available on AI-compatible iPhone models. Here’s why. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-health-app-ios-27-3-heart.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "Apple Ordered to Pay $2 in Legal Dispute",
-      "link": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/",
-      "pubDate": "Fri, 18 Dec 2026 20:40:17 +0000",
-      "description": "In 2025, Apple was ordered to pay $110 million in damages to Spanish company TOT Power Control after a jury found wireless chips in iPhones, iPads, and Apple Watches violated one of TOT's 3G paten",
-      "image": "https://images.macrumors.com/article-new/2021/04/Apple-Logo-Cash-Yellow.jpg",
-      "source": "MacRumors"
     },
     {
       "title": "Apple now owes just $2 rather than $110.7 million in patent dispute",
@@ -794,284 +1066,12 @@
       "source": "9to5Mac"
     },
     {
-      "title": "Apple Watch keeps getting better with these four new AI apps",
-      "link": "https://9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri/",
-      "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
-      "description": "Apple Watch ( from $179, reg. $249 ) has picked up four new AI apps in less than six weeks. Here’s what each one can do, plus a tip for the AI app built into watchOS 27. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/watchos-27-dynamic-app-grid-new-siri.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "These amazing MacBook deals still arrive in time for Christmas",
-      "link": "https://9to5mac.com/2026/12/18/best-last-minute-mac-christmas-deals/",
-      "pubDate": "Fri, 18 Dec 2026 12:53:15 +0000",
-      "description": "While you can still land AirPods Pro 3 at $100 off , the new AirPods 5 at the $89 all-time low , and, now, AirPods Max 2 down even lower at a giant $150 off , the MacBook deals are flying as we push i",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macbook-pro-proled-xdr-ports.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Apple TV’s hit film Greyhound is getting a sequel, release date announced",
-      "link": "https://9to5mac.com/2026/12/18/apple-tv-hit-greyhound-sequel-release-date/",
-      "pubDate": "Fri, 18 Dec 2026 12:19:08 +0000",
-      "description": "The Apple TV hit film Greyhound , starring Tom Hanks and released during the pandemic, has been one of its most successful original movies and still charts highly on its Top 10 movies list, six years ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-greyhound-2.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
-      "link": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
-      "pubDate": "Fri, 18 Dec 2026 02:58:07 +0000",
-      "description": "OpenAI is rolling out its first ChatGPT app for Apple Watch. You can now reach your Dot from your watch face or your Mac’s menu bar. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-apple-watch-app-dots.webp?w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?",
-      "link": "https://9to5mac.com/2026/12/17/daily-december-17-2026/",
-      "pubDate": "Thu, 17 Dec 2026 23:25:09 +0000",
-      "description": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for O",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
-      "link": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/",
-      "pubDate": "Thu, 17 Dec 2026 22:38:11 +0000",
-      "description": "With 57 premieres across new movies, new shows, and new seasons of returning favorites, Apple TV had one of its busiest years since its launch in 2019. Here’s everything that premiered on the service ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "WhatsApp is bringing official Harry Potter chat themes to the iPhone app",
-      "link": "https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app/",
-      "pubDate": "Thu, 17 Dec 2026 22:14:07 +0000",
-      "description": "As WhatsApp works to expand its chat customization options, the platform is also experimenting with themes developed in collaboration with third parties. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/whatsapp-ios27.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on",
-      "link": "https://9to5mac.com/2026/12/17/happy-hour-621/",
-      "pubDate": "Thu, 17 Dec 2026 22:01:11 +0000",
-      "description": "Benjamin and Chance talk about what’s new in iOS 27.3, and the start of the 27.4 beta train. Bloomberg reports Vision Pro stock is dwindling, suggesting the end is near for Apple’s first headset. Also",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
-      "link": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
-      "pubDate": "Thu, 17 Dec 2026 21:51:33 +0000",
-      "description": "Following its teardowns of the iPhone Duo , the touchscreen MacBook Pro , and the Apple HomeView , today it was the new iPad mini (A20 Pro) ’s turn to go under iFixit’s knife. Here are the details. mo",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ipadmini-teardown.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "iPhone Duo takes home MKBHD’s ‘Phone of the Year’ award",
-      "link": "https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award/",
-      "pubDate": "Thu, 17 Dec 2026 20:46:05 +0000",
-      "description": "MKBHD’s annual Smartphone Awards video is up, and while Apple’s first foldable didn’t win the Best Foldable award, it did take home the biggest award of the year. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mkbhd-duo.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Three Apple Watch tips that made health tracking more useful for me",
-      "link": "https://9to5mac.com/2026/12/17/apple-watch-tips-daylight-sleep-heart-rate/",
-      "pubDate": "Thu, 17 Dec 2026 20:31:03 +0000",
-      "description": "Apple Watch ( from $179, reg. $249 ) lets you capture health data throughout the day and while you sleep. Here’s how to check three key metrics that I find the most useful. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-uotra-4-readiness.webp?w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Apple says iPhone XS Max is now obsolete",
-      "link": "https://9to5mac.com/2026/12/17/apple-says-iphone-xs-max-is-now-obsolete/",
-      "pubDate": "Thu, 17 Dec 2026 20:06:07 +0000",
-      "description": "Apple has updated its list of vintage and obsolete products today, with two iPhone models now deemed ‘obsolete’—most notably the popular iPhone XS Max. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2020/12/apple-iphone-xs-max.jpg?quality=82&strip=all&w=1200",
-      "source": "9to5Mac"
-    },
-    {
       "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
       "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
       "pubDate": "Thu, 17 Dec 2026 19:51:27 +0000",
       "description": "",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
       "source": "Ars Technica"
-    },
-    {
-      "title": "iOS 27.3 gives iCloud+ subscribers two new benefits",
-      "link": "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/",
-      "pubDate": "Thu, 17 Dec 2026 19:38:52 +0000",
-      "description": "iCloud+ keeps adding new perks for subscribers, including two that are available with the recently released iOS 27.3. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/icloud-ios-27-blue.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "iOS 27.4: New features, release date, more",
-      "link": "https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/",
-      "pubDate": "Thu, 17 Dec 2026 19:11:56 +0000",
-      "description": "iOS 27.4 is now available for developers and public beta users . The update includes several notable new features for iPhone users, including a new search capability in Safari. Here’s everything you n",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27.4.webp?w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out [U: Public]",
-      "link": "https://9to5mac.com/2026/12/17/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out/",
-      "pubDate": "Thu, 17 Dec 2026 18:35:20 +0000",
-      "description": "Update, December 17: The public betas are now available as well. In addition to macOS 27.4 beta 1 , Apple is also rolling out the first Release Candidates for macOS Sequoia 15.8.5 and macOS Tahoe 26.7",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/macOS-26-Tahoe-blue.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "macOS 27.4 public beta 1 now available, here’s what to expect",
-      "link": "https://9to5mac.com/2026/12/17/macos-27-4-public-beta-1-now-available-heres-what-to-expect/",
-      "pubDate": "Thu, 17 Dec 2026 18:34:17 +0000",
-      "description": "Following the release of the first macOS 27.4 developer beta on Tuesday, Apple is now rolling out the update to public beta testers. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macOS-27.4-public.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Apple releases public beta for iPadOS 27.4 and more, here’s what’s new",
-      "link": "https://9to5mac.com/2026/12/17/apple-releases-public-beta-for-ipados-27-4-and-more-heres-whats-new/",
-      "pubDate": "Thu, 17 Dec 2026 18:32:47 +0000",
-      "description": "Apple released its first developer betas this week for iPadOS 27.4, watchOS 27.4, tvOS 27.4, and more. And now today, public beta versions of iPadOS 27.4 and Apple’s other 27.4 releases are available ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iPadOS-27.4-public.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "iOS 27.4 public beta 1 is out, here’s what’s new and how to install it",
-      "link": "https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more/",
-      "pubDate": "Thu, 17 Dec 2026 18:32:39 +0000",
-      "description": "Apple has released the first iOS 27.4 public beta for iPhone. The update adds a new way to search Google from Safari and lets more iPhone users customize how Siri AI sounds. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-public.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Meta opens up the voice behind Muse to other apps",
-      "link": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/",
-      "pubDate": "Thu, 17 Dec 2026 18:24:51 +0000",
-      "description": "Meta announced today that developers can now use the same speech-to-speech model in their own apps. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Muse-by-Meta.webp?w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Claude can now clean up your dictation in almost any Mac app",
-      "link": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/",
-      "pubDate": "Thu, 17 Dec 2026 18:13:58 +0000",
-      "description": "Anthropic just announced that Claude can now take dictation in almost any Mac app, even on the free plan. Claude for iPhone is also gaining live translation for face-to-face conversations. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/claude-voice.png?w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
-      "link": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/",
-      "pubDate": "Thu, 17 Dec 2026 18:02:15 +0000",
-      "description": "Perplexity for Engineering is out today in the Perplexity Mac app and on the command line. The new AI coding agent can switch models in the middle of a task. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "iOS 27.3.1 could launch soon as next iPhone update",
-      "link": "https://9to5mac.com/2026/12/17/ios-27-3-1-could-launch-soon-as-next-iphone-update/",
-      "pubDate": "Thu, 17 Dec 2026 17:19:06 +0000",
-      "description": "Apple shipped iOS 27.3 to all users earlier this week , but a bug fix iOS 27.3.1 update could be on the way soon too. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iOS-27.3-hero.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Sketch co-founders launch Elyx, a free Mac app for designing with AI",
-      "link": "https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/",
-      "pubDate": "Thu, 17 Dec 2026 17:10:24 +0000",
-      "description": "Elyx for Mac is out of beta today . The free design app from Sketch co-founders Pieter Omvlee and Emanuel Sá works with the ChatGPT or Claude subscription you already have. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/elyxr.webp?w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "iOS 27.3 has hidden new privacy feature, here’s how to enable it",
-      "link": "https://9to5mac.com/2026/12/17/ios-27-3-has-hidden-new-privacy-feature-heres-how-to-enable-it/",
-      "pubDate": "Thu, 17 Dec 2026 16:54:25 +0000",
-      "description": "iOS 27.3 launched this week with many features for iPhone users, including one change that’s easy to miss: a new privacy feature for Safari that’s off by default. Here’s how to enable it. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-18-pro-glacier-home-screen-ios-27.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Deals: Apple Watch Series 12 $100 off, Ceramic $110 off, M5 MacBook Air $999, AirPods, more",
-      "link": "https://9to5mac.com/2026/12/17/deals-apple-watch-series-12-macbook-air-airpods/",
-      "pubDate": "Thu, 17 Dec 2026 16:37:23 +0000",
-      "description": "Joining the ongoing $179 low, MacBook Neo from $629 , and Apple’s latest AirTag 2 from $19 each. Everything else awaits below. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-Apple-Watch-Series-12-AirPods-MacBook-Air.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "New details on OpenAI hardware product include release timing, software, more",
-      "link": "https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more/",
-      "pubDate": "Thu, 17 Dec 2026 16:19:42 +0000",
-      "description": "OpenAI is preparing to unveil its first hardware product, and a new report from The Information provides updates on release timing, design, app integration, and more. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/chatgpt-app-icon-dark-openai.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Apple Sports gives college football fans two new reasons to open the app",
-      "link": "https://9to5mac.com/2026/12/17/apple-sports-live-weather-college-football-playoff-bracket/",
-      "pubDate": "Thu, 17 Dec 2026 16:10:46 +0000",
-      "description": "Apple Sports can now tell you how hard the wind is blowing when your team lines up for a 50-yard field goal. Today’s update also adds a College Football Playoff bracket just in time for Friday night’s",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-sports.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Eight CarPlay apps to check the weather ahead on your next road trip",
-      "link": "https://9to5mac.com/2026/12/17/weather-apps-for-carplay/",
-      "pubDate": "Thu, 17 Dec 2026 16:02:46 +0000",
-      "description": "Apple’s Weather app is still missing from the CarPlay Home Screen. You can ask Siri for the forecast or add a Weather widget, but what if you want to see where it’s raining along your route? Here are ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/carplay-weather-apps.webp?w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "iOS 27.3 adds new Apple Photos feature that’s an instant favorite",
-      "link": "https://9to5mac.com/2026/12/17/ios-27-3-adds-new-apple-photos-feature-thats-an-instant-favorite/",
-      "pubDate": "Thu, 17 Dec 2026 15:21:38 +0000",
-      "description": "iOS 27.3 launched this week with many new features , including a powerful Apple Photos upgrade that’s become an instant favorite for me. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Security Bite Podcast: Surveillance pricing, holiday scams, and what your data is worth, with Ironwall’s Ron Zayas (Part 1)",
-      "link": "https://9to5mac.com/2026/12/17/security-bite-podcast-surveillance-pricing-holiday-scams-and-what-your-data-is-worth-with-ironwalls-ron-zayas-part-1/",
-      "pubDate": "Thu, 17 Dec 2026 15:09:21 +0000",
-      "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to man",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "‘Accidental hacker’ took over Govee devices, could have controlled 37M of them",
-      "link": "https://9to5mac.com/2026/12/17/accidental-hacker-took-over-govee-devices-could-have-controlled-37m-of-them/",
-      "pubDate": "Thu, 17 Dec 2026 14:07:34 +0000",
-      "description": "The man who describes himself as an “accidental hacker” after he took control of 7,000 robocleaners while attempting to control his own vacuum cleaner with a PS5 gamepad has now found an even more ala",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Govee-devices-device-hack.jpg?quality=82&strip=all&w=1500",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "How to unlock dark mode in three popular iPhone apps",
-      "link": "https://9to5mac.com/2026/12/17/iphone-dark-mode-amazon-facebook-linkedin/",
-      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
-      "description": "If you use dark mode on your iPhone, you’d be forgiven for thinking Amazon, Facebook, and LinkedIn don’t support it. It turns out each has support, but the toggle is hidden. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/amazon-facebook-linkedin-dark-mode.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Apple supplier Foxconn gets dragged into the Nvidia Chinese chip sale scandal",
-      "link": "https://9to5mac.com/2026/12/17/apple-supplier-foxconn-gets-dragged-into-the-nvidia-chinese-chip-sale-scandal/",
-      "pubDate": "Thu, 17 Dec 2026 13:30:58 +0000",
-      "description": "Jensen Huang may have been reinstated as Nvidia CEO last month, but the controversies surrounding the company are very far from over. In particular, it now seems very clear that backdoor routes were u",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-supplier-Foxconn-gets-dragged-into-the-Nvidia-Chinese-chip-sale-scandal.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Vision Pro may be dead, but I believe the tech still has a future",
-      "link": "https://9to5mac.com/2026/12/17/vision-pro-may-be-dead-but-i-believe-the-tech-still-has-a-future/",
-      "pubDate": "Thu, 17 Dec 2026 13:07:14 +0000",
-      "description": "A report yesterday gave a very strong impression that Vision Pro as a product is dead. It appears Apple may have near-ceased manufacturing the device some time ago and is now getting close to running ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Vision-Pro-may-be-dead-but-I-believe-the-tech-still-has-a-future.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
     },
     {
       "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",

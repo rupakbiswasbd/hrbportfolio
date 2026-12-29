@@ -1,6 +1,214 @@
 {
-  "updatedAt": "2026-12-28T09:17:40.294Z",
+  "updatedAt": "2026-12-29T09:03:00.517Z",
   "items": [
+    {
+      "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+      "link": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+      "pubDate": "Mon, 28 Dec 2026 22:15:19 +0000",
+      "description": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+      "link": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
+      "pubDate": "Mon, 28 Dec 2026 21:43:44 +0000",
+      "description": "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices. Apple's firmware catalog has a malformed entry for the AirPods Pro 3 , causing i",
+      "image": "https://images.macrumors.com/article-new/2026/11/airpods-pro-3-green-.jpeg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "How to Return an Apple Christmas Gift Without a Receipt",
+      "link": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/",
+      "pubDate": "Mon, 28 Dec 2026 21:00:12 +0000",
+      "description": "If you received an Apple product for Christmas without a gift receipt, you can use its serial number to check whether Apple will take it back. In the U.S., Apple's online gift returns process is avail",
+      "image": "https://images.macrumors.com/article-new/2025/07/apple-sales-tax-holiday.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "My MX Master 4 is even better now with this TextSniper shortcut",
+      "link": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut/",
+      "pubDate": "Mon, 28 Dec 2026 20:50:38 +0000",
+      "description": "Though it took me a while to give TextSniper a try, pairing it with a dedicated button on my MX Master 4 made copying text on my Mac a whole lot easier. Here’s how I set it up. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mx-master-textsniper.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple wins document order against OpenAI, but must narrow its searches",
+      "link": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
+      "pubDate": "Mon, 28 Dec 2026 19:29:00 +0000",
+      "description": "U.S. District Judge Edward J. Davila has partially granted Apple’s request to compel OpenAI and former Apple executive Tang Tan to turn over documents related to their ongoing trade secret theft lawsu",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-03.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "MagSafe Monday: The HiWe wallet is my new everyday carry thanks to room for cash, 9 cards, and Find My",
+      "link": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my/",
+      "pubDate": "Mon, 28 Dec 2026 19:13:00 +0000",
+      "description": "My dream MagSafe wallet holds cash and plenty of cards, supports Find My, and has a long battery life. The HiWe MagSafe wallet is the one I’m carrying every day right now because it checks all the box",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley_820857.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Using my Mac to research family history",
+      "link": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac/",
+      "pubDate": "Mon, 28 Dec 2026 18:55:51 +0000",
+      "description": "If you have a little downtime with family over the holidays, here’s a Mac project recommendation. Pick a grandparent or great-grandparent and see how much you can learn about their childhood with just",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macfamilytree.webp?w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+      "link": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "pubDate": "Mon, 28 Dec 2026 18:52:22 +0000",
+      "description": "OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your iPhone, try it out, and ask for changes without touching a Mac. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "WhatsApp is bringing post-quantum protection to iPhone users",
+      "link": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
+      "pubDate": "Mon, 28 Dec 2026 18:29:12 +0000",
+      "description": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-06.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
+      "link": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes/",
+      "pubDate": "Mon, 28 Dec 2026 18:26:01 +0000",
+      "description": "Apple tested multiple changes for the Home Screen prior to launching iOS 27 , but never released them, according to leaker pdfu. Signs of the features are tucked away in iOS 27 and were added in the f",
+      "image": "https://images.macrumors.com/article-new/2026/12/ios-27-home-screen-unreleased.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
+      "link": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories/",
+      "pubDate": "Mon, 28 Dec 2026 18:02:00 +0000",
+      "description": "If you just unwrapped a new iPhone this holiday season, it’s time to shop for new accessories. There’s a robust ecosystem of MagSafe accessories for iPhone on the market, and these are some of my favo",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/MagSafe-holiday-retouched.jpg?quality=82&strip=all&w=1500",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Got a new Mac? Here are five apps I can’t live without",
+      "link": "https://9to5mac.com/2026/12/28/here-are-five-mac-apps-i-cant-live-without/",
+      "pubDate": "Mon, 28 Dec 2026 17:30:10 +0000",
+      "description": "Whether you just got your first Mac or upgraded to a brand-new machine, it’s always helpful to get started on the right set of tools. Here are the very first apps I usually install as soon as I get a ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/macbook-air-hello-m2.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "pubDate": "2026-12-28T12:16:06-05:00",
+      "description": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "HomeView is still hard to find, but you might not have to wait until February",
+      "link": "https://9to5mac.com/2026/12/28/apple-homeview-availability-after-christmas/",
+      "pubDate": "Mon, 28 Dec 2026 16:55:14 +0000",
+      "description": "More than six weeks after HomeView went on sale, Apple is still quoting February delivery for all four colors of its $299 smart display. You may have better luck with Amazon for now. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-homeview-tabletop-four-colors.jpg?quality=82&strip=all&w=1500",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Judge orders closer look at 50 disputed Apple documents in Epic Games case",
+      "link": "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/",
+      "pubDate": "Mon, 28 Dec 2026 16:39:26 +0000",
+      "description": "Judge Thomas Hixson has decided to review 50 documents that Epic says Apple improperly withheld as part of the ongoing proceedings over its proposed App Store commissions. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/03/epic-app-store.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "pubDate": "2026-12-28T10:46:39-05:00",
+      "description": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Na",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "pubDate": "2026-12-28T10:13:10-05:00",
+      "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on S",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "My favorite tips and tricks for new AirPods users",
+      "link": "https://9to5mac.com/2026/12/28/tips-and-tricks-airpods-pro-3-airpods-5/",
+      "pubDate": "Mon, 28 Dec 2026 15:08:03 +0000",
+      "description": "AirPods Pro 3 and AirPods 5 were some of the most popular Christmas gifts this year. We saw aggressive discounts throughout the holiday season, which led to a ton of people unwrapping AirPods over the",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/airpods-5-vs-airpods-pro-holiday.jpg.webp?w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off",
+      "link": "https://www.macrumors.com/2026/12/28/new-year-apple-watch-series-12/",
+      "pubDate": "Mon, 28 Dec 2026 14:38:01 +0000",
+      "description": "If you're looking to purchase an Apple Watch for any New Year's resolutions, Amazon has you covered today with all-time low prices on the Apple Watch Series 12. Prices start at $299.00 for the 42m",
+      "image": "https://images.macrumors.com/article-new/2026/12/apple-watch-series-12-gold-glitter.jpeg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "pubDate": "2026-12-28T09:00:00-05:00",
+      "description": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control pan",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
+      "link": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/",
+      "pubDate": "Mon, 28 Dec 2026 13:58:41 +0000",
+      "description": "A new leak today gives us another tidbit of information on what to expect from next year’s iPhone 20 Pro. According to the latest rumor, the iPhone 20 Pro phones will have larger batteries and be wide",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-19-20-pro-mockup-flare.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "pubDate": "2026-12-28T08:00:00-05:00",
+      "description": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managin",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "pubDate": "2026-12-28T07:30:00-05:00",
+      "description": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "pubDate": "2026-12-28T07:00:00-05:00",
+      "description": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the f",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "The AI race to where?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "pubDate": "2026-12-28T07:00:00-05:00",
+      "description": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending ex",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
+    },
+    {
+      "title": "Building apps with AI: My biggest lessons of 2026",
+      "link": "https://www.avanderlee.com/ai-development/building-apps-with-ai-lessons-2026/",
+      "pubDate": "Mon, 28 Dec 2026 11:20:00 +0000",
+      "description": "Building apps with AI has become so easy that I found myself buying five new domains in a single week and with that, starting five new products. That isn’t necessarily a bad sign, but it does show how",
+      "image": "https://swiftlee-banners.herokuapp.com/imagegenerator.php?title=Building+apps+with+AI%3A+My+biggest+lessons+of+2026",
+      "source": "Antoine van der Lee"
+    },
     {
       "title": "Why Your iPhone's Calendar May Already Show Week 1 of 2027",
       "link": "https://www.macrumors.com/2026/12/28/why-calendar-may-already-show-week-1-2027/",
@@ -178,22 +386,6 @@
       "source": "MacRumors"
     },
     {
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "pubDate": "2026-12-26T08:00:00-05:00",
-      "description": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from othe",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "pubDate": "2026-12-26T07:00:00-05:00",
-      "description": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
       "title": "How to Collect Christmas Photos From iPhone and Android Users",
       "link": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users/",
       "pubDate": "Sat, 26 Dec 2026 09:00:13 +0000",
@@ -248,30 +440,6 @@
       "description": "I’ve been using Carv , the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost my fun, and connect more with ",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/carv-review-ski-coach.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "pubDate": "2026-12-25T08:00:00-05:00",
-      "description": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "pubDate": "2026-12-25T07:00:00-05:00",
-      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "pubDate": "2026-12-25T07:00:00-05:00",
-      "description": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned wh",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
     },
     {
       "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
@@ -346,22 +514,6 @@
       "source": "9to5Mac"
     },
     {
-      "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
-      "link": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/",
-      "pubDate": "Thu, 24 Dec 2026 19:27:39 +0000",
-      "description": "Apple is canceling or choosing not to renew eight Apple TV shows, according to Deadline . Brothers - Matthew McConaughey and Woody Harrelson starred as fictionalized versions of themselves who might b",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-tv-sugar.jpg",
-      "source": "MacRumors"
-    },
-    {
-      "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
-      "link": "https://www.macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable/",
-      "pubDate": "Thu, 24 Dec 2026 18:51:53 +0000",
-      "description": "Apple today shared a short ad promoting the Apple Watch Series 12 as a tool for staying on track with fitness goals. The video features people working out succumbing to pillows falling from the sky. W",
-      "image": "https://images.macrumors.com/t/90uVkJwScPNLh8aZb0eQpCDjBuE=/1600x/article-new/2026/12/apple-watch-ad-comfort.jpg",
-      "source": "MacRumors"
-    },
-    {
       "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
       "link": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
       "pubDate": "Thu, 24 Dec 2026 18:08:37 +0000",
@@ -370,52 +522,12 @@
       "source": "9to5Mac"
     },
     {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "pubDate": "2026-12-24T13:00:00-05:00",
-      "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic opera",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
-      "title": "Remember Apple's Christmas '12 Days of Gifts'?",
-      "link": "https://www.macrumors.com/2026/12/24/remember-apple-12-days-of-gifts/",
-      "pubDate": "Thu, 24 Dec 2026 16:51:31 +0000",
-      "description": "Thirteen years ago, you could open an app on your iPhone each morning to receive a small gift from Apple. The app was called \" 12 Days of Gifts .\" From December 26 through to January 6, Apple offered ",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-12-days-of-christmas.jpeg",
-      "source": "MacRumors"
-    },
-    {
-      "title": "How to Record a Karaoke Video on Your iPhone",
-      "link": "https://www.macrumors.com/how-to/record-karaoke-video-iphone/",
-      "pubDate": "Thu, 24 Dec 2026 16:45:06 +0000",
-      "description": "If you feel the need for karaoke after your holiday dinner, Apple Music is the place to record a clip. Introduced in iOS 27.3, Selfie Sing opens your iPhone's front camera and keeps the lyrics on scre",
-      "image": "https://images.macrumors.com/article-new/2026/07/General-Music-App-Feature.jpg",
-      "source": "MacRumors"
-    },
-    {
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "pubDate": "2026-12-24T10:30:00-05:00",
-      "description": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particular",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
-    },
-    {
       "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
       "link": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
       "pubDate": "Thu, 24 Dec 2026 13:22:14 +0000",
       "description": "The privacy -based backlash against smart glasses continues, with one European country imposing an immediate ban on the sale of Meta glasses , and other countries likely to follow. With growing concer",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/apple-glasses-02.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "pubDate": "2026-12-24T08:08:03-05:00",
-      "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
     },
     {
       "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
@@ -938,54 +1050,6 @@
       "source": "9to5Mac"
     },
     {
-      "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
-      "link": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new/",
-      "pubDate": "Mon, 21 Dec 2026 18:39:21 +0000",
-      "description": "Apple has released a new software update for iPhone users today: iOS 27.3.1. Here’s what’s new. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iOS-27.3-hero.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Proton built a translator around privacy, but Apple still has one big advantage",
-      "link": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy/",
-      "pubDate": "Mon, 21 Dec 2026 18:03:05 +0000",
-      "description": "Proton just launched Proton Translate, a free, privacy-focused alternative to Apple’s Translate app with support for 75 languages. That’s nearly four times as many as Apple’s app supports. When it com",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/proton-translate-english-french.png?w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Google releases Antigravity app on Android and iPhone",
-      "link": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
-      "pubDate": "Mon, 21 Dec 2026 16:53:06 +0000",
-      "description": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Google-antigravity-mobile-cover-a.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Shrinking season 4 is coming: Here’s everything we know so far",
-      "link": "https://9to5mac.com/2026/12/21/shrinking-season-4-is-coming-heres-everything-we-know-so-far/",
-      "pubDate": "Mon, 21 Dec 2026 16:41:59 +0000",
-      "description": "Apple TV’s hit comedy Shrinking is coming back soon for season 4. Here’s everything we know so far about Shrinking’s return. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/shrinking-s3-cast.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Deals: M5 Pro MacBook Pro $500 off, MacBook Air $999, MacBook Neo $629, more",
-      "link": "https://9to5mac.com/2026/12/21/deals-m5-pro-macbook-pro-air-neo-airpods/",
-      "pubDate": "Mon, 21 Dec 2026 16:27:42 +0000",
-      "description": "While you can still land AirPods Pro 3 at the brilliant $100 off and there are even some AirPods Max 2 models at $150 off , today we are focused on some deep Apple deals still shipping in time for Chr",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-Christmas-deals-MacBook-AirPods.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Darkroom adds live before-and-after views and one-tap saving for photo edits",
-      "link": "https://9to5mac.com/2026/12/21/darkroom-7-8-split-compare-quick-save/",
-      "pubDate": "Mon, 21 Dec 2026 16:14:24 +0000",
-      "description": "Darkroom 7.8 is out today with a new way to see the difference your edits make to a photo on iPhone, iPad, and Mac. You can also save your edits with a single tap and share your favorite presets priva",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/darkroom-7-8-hero.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
       "title": "Declarative data pipelines with Swift result builders",
       "link": "https://www.swiftbysundell.com/articles/declarative-data-pipelines-with-swift-result-builders",
       "pubDate": "Mon, 21 Dec 2026 16:45:00 +0100",
@@ -994,68 +1058,12 @@
       "source": "Swift by Sundell"
     },
     {
-      "title": "The hardware and software reasons for photographers to choose iPhone over Android",
-      "link": "https://9to5mac.com/2026/12/21/the-hardware-and-software-reasons-for-photographers-to-choose-iphone-over-android/",
-      "pubDate": "Mon, 21 Dec 2026 15:25:54 +0000",
-      "description": "Anyone who is honest about their choice of smartphone will acknowledge that neither iPhone nor Android takes the lead in every respect. In very large part, the decision will come down to which ecosyst",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/The-hardware-and-software-reasons-for-photographers-to-choose-iPhone-over-Android.jpeg?quality=82&strip=all&w=1400",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Messages got two feature upgrades it really needed in iOS 27",
-      "link": "https://9to5mac.com/2026/12/21/messages-got-two-feature-upgrades-it-really-needed-in-ios-27/",
-      "pubDate": "Mon, 21 Dec 2026 15:20:41 +0000",
-      "description": "iOS 27 introduced a wide variety of new features across many Apple apps, including Messages . Here are two recent upgrades for Messages that the app really needed. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Apple Photos could soon get another app redesign, here’s what it looks like",
-      "link": "https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like/",
-      "pubDate": "Mon, 21 Dec 2026 14:30:13 +0000",
-      "description": "Apple Photos last got a big redesign in iOS 18, and it proved controversial. Now leaker pdfu has found evidence in iOS 27 code of another big design change in the works for the Photos app. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/ios-27-photos-app-icon-fi-purple.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Amazon shopping comes to Apple’s iMessage",
-      "link": "https://9to5mac.com/2026/12/21/amazon-shopping-imessage-instinct/",
-      "pubDate": "Mon, 21 Dec 2026 14:29:21 +0000",
-      "description": "You can now shop Amazon over iMessage with Instinct. The AI assistant can recommend products from Amazon right in the Messages app, and you don’t even have to link your Amazon account. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/amazon-instinct-imessage-iphone.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "How to use Claude to check for redundant Mac apps and login items",
-      "link": "https://9to5mac.com/2026/12/21/how-to-use-claude-to-check-for-redundant-mac-apps-and-login-items/",
-      "pubDate": "Mon, 21 Dec 2026 14:22:52 +0000",
-      "description": "I recently needed to add a login item in System Settings on my Mac, and while I was there, decided to review the existing ones. Not only were some of them ones I no longer needed, but there were some ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/How-to-use-Claude-to-check-for-redundant-Mac-apps-and-login-items.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
       "title": "How I review coding agent work on my Mac mini from my phone",
       "link": "https://www.avanderlee.com/ai-development/review-coding-agent-work-mac-mini-phone/",
       "pubDate": "Mon, 21 Dec 2026 13:30:00 +0000",
       "description": "My agentic coding workflow for UI work is simple: the agent on my Mac mini publishes what it built as a visual review, and I open that review on my phone. I only look at what changed, comment on the e",
       "image": "https://swiftlee-banners.herokuapp.com/imagegenerator.php?title=How+I+review+coding+agent+work+on+my+Mac+mini+from+my+phone",
       "source": "Antoine van der Lee"
-    },
-    {
-      "title": "OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said",
-      "link": "https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/",
-      "pubDate": "Mon, 21 Dec 2026 13:21:59 +0000",
-      "description": "OpenAI’s Skydive appears to give an incredible new way to turn your Mac or iPhone into a remarkably intelligent agent. The company’s video was almost jaw-dropping in its capabilities. However, the exp",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Open-Ai-Skydive-costs-and-risks.webp?w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Halide developer weighs in on whether the iPhone Duo cameras are good enough",
-      "link": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough/",
-      "pubDate": "Mon, 21 Dec 2026 12:21:33 +0000",
-      "description": "One of the biggest compromises you have to make when choosing the iPhone Duo over the iPhone 18 Pro are the photographic ones. You’d expect the developer of Halide to be particularly critical of these",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04556-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
     },
     {
       "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
@@ -1280,14 +1288,6 @@
       "description": "",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/apple-music-rebrand-icon-1152x648.jpg",
       "source": "Ars Technica"
-    },
-    {
-      "title": "SwiftUI Performance: Find Redraws in Xcode Instruments",
-      "link": "https://www.avanderlee.com/swiftui/swiftui-performance-xcode-instruments/",
-      "pubDate": "Mon, 19 Oct 2026 11:27:45 +0000",
-      "description": "{/ Converted from WordPress post 203643 by scripts/wp/convert.ts /} SwiftUI performance problems often come down to views that redraw too often or take too long to run their body. Before you can fix t",
-      "image": "https://swiftlee-banners.herokuapp.com/imagegenerator.php?title=SwiftUI+Performance%3A+Find+Redraws+in+Xcode+Instruments",
-      "source": "Antoine van der Lee"
     },
     {
       "title": "Apple’s first smart display is the 7-inch HomeView for $299",

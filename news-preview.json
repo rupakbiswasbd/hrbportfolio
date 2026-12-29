@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-28T09:17:40.294Z",
+  "updatedAt": "2026-12-29T09:03:00.517Z",
   "items": [
     {
-      "title": "Why Your iPhone's Calendar May Already Show Week 1 of 2027",
-      "link": "https://www.macrumors.com/2026/12/28/why-calendar-may-already-show-week-1-2027/",
-      "pubDate": "Mon, 28 Dec 2026 09:00:09 +0000",
-      "description": "New Year's Day is still four days away, but on an iPhone using the default U.S. calendar settings, the first week of 2027 began yesterday. To check, open Settings, tap Apps, select Calendar, and enabl",
-      "image": "https://images.macrumors.com/article-new/2022/01/General-Calendar-Feature.jpg",
+      "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+      "link": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+      "pubDate": "Mon, 28 Dec 2026 22:15:19 +0000",
+      "description": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+      "link": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
+      "pubDate": "Mon, 28 Dec 2026 21:43:44 +0000",
+      "description": "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices. Apple's firmware catalog has a malformed entry for the AirPods Pro 3 , causing i",
+      "image": "https://images.macrumors.com/article-new/2026/11/airpods-pro-3-green-.jpeg",
       "source": "MacRumors"
     },
     {
-      "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
-      "link": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo/",
-      "pubDate": "Mon, 28 Dec 2026 02:39:52 +0000",
-      "description": "When Apple introduced the redesigned M4 Mac mini in late 2024, it came in at a stellar pricetag: $499 for education, and $599 for everyone else. That was with 16GB of unified memory, and 256GB of stor",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Mac-mini-FI.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
-      "link": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/",
-      "pubDate": "Mon, 28 Dec 2026 02:25:44 +0000",
-      "description": "Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-music-03.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac"
+      "title": "How to Return an Apple Christmas Gift Without a Receipt",
+      "link": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/",
+      "pubDate": "Mon, 28 Dec 2026 21:00:12 +0000",
+      "description": "If you received an Apple product for Christmas without a gift receipt, you can use its serial number to check whether Apple will take it back. In the U.S., Apple's online gift returns process is avail",
+      "image": "https://images.macrumors.com/article-new/2025/07/apple-sales-tax-holiday.jpg",
+      "source": "MacRumors"
     }
   ]
 }

@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-29T09:03:00.517Z",
+  "updatedAt": "2026-12-30T08:57:16.163Z",
   "items": [
     {
-      "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
-      "link": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
-      "pubDate": "Mon, 28 Dec 2026 22:15:19 +0000",
-      "description": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&strip=all&w=1600",
+      "title": "Hacker Stole Google Gemini AI Code",
+      "link": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+      "pubDate": "Wed, 30 Dec 2026 00:48:39 +0000",
+      "description": "Google today said that it \"experienced a cyber intrusion\" on December 24 and 25. An attacker exploited a vulnerability \"involving an employee credential\" to access a cloud testing environment for Gemi",
+      "image": "https://images.macrumors.com/article-new/2026/04/gemini-for-mac-app-google.jpg",
+      "source": "MacRumors"
+    },
+    {
+      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+      "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+      "pubDate": "Wed, 30 Dec 2026 00:14:24 +0000",
+      "description": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed mo",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
     },
     {
-      "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
-      "link": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
-      "pubDate": "Mon, 28 Dec 2026 21:43:44 +0000",
-      "description": "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices. Apple's firmware catalog has a malformed entry for the AirPods Pro 3 , causing i",
-      "image": "https://images.macrumors.com/article-new/2026/11/airpods-pro-3-green-.jpeg",
-      "source": "MacRumors"
-    },
-    {
-      "title": "How to Return an Apple Christmas Gift Without a Receipt",
-      "link": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/",
-      "pubDate": "Mon, 28 Dec 2026 21:00:12 +0000",
-      "description": "If you received an Apple product for Christmas without a gift receipt, you can use its serial number to check whether Apple will take it back. In the U.S., Apple's online gift returns process is avail",
-      "image": "https://images.macrumors.com/article-new/2025/07/apple-sales-tax-holiday.jpg",
-      "source": "MacRumors"
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "pubDate": "2026-12-29T18:24:45-05:00",
+      "description": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liqu",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge"
     }
   ]
 }

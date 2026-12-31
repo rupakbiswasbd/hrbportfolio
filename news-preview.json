@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-30T08:57:16.163Z",
+  "updatedAt": "2026-12-31T08:55:10.518Z",
   "items": [
     {
-      "title": "Hacker Stole Google Gemini AI Code",
-      "link": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
-      "pubDate": "Wed, 30 Dec 2026 00:48:39 +0000",
-      "description": "Google today said that it \"experienced a cyber intrusion\" on December 24 and 25. An attacker exploited a vulnerability \"involving an employee credential\" to access a cloud testing environment for Gemi",
-      "image": "https://images.macrumors.com/article-new/2026/04/gemini-for-mac-app-google.jpg",
+      "title": "Look Back at Apple's 2026 With The MacRumors Show",
+      "link": "https://www.macrumors.com/2026/12/31/look-back-at-apple-2026/",
+      "pubDate": "Thu, 31 Dec 2026 08:30:12 +0000",
+      "description": "If you missed the final episode of The MacRumors Show for 2026, there's still time to listen on Apple Podcasts or watch on YouTube before midnight. We look back at the year Apple turned 50, John Ternu",
+      "image": "https://images.macrumors.com/article-new/2026/12/TMRS-223-Year-In-Apple-2026-Thumb.jpg",
       "source": "MacRumors"
     },
     {
-      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
-      "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
-      "pubDate": "Wed, 30 Dec 2026 00:14:24 +0000",
-      "description": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed mo",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&w=1600",
+      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+      "link": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+      "pubDate": "Thu, 31 Dec 2026 01:04:52 +0000",
+      "description": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details. more",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&strip=all&w=1600",
       "source": "9to5Mac"
     },
     {
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "pubDate": "2026-12-29T18:24:45-05:00",
-      "description": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liqu",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge"
+      "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
+      "link": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+      "pubDate": "Wed, 30 Dec 2026 23:09:50 +0000",
+      "description": "In an interview with Fortune , Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/browser-choice-screen.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac"
     }
   ]
 }
